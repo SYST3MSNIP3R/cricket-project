@@ -1,0 +1,501 @@
+{
+  "players_descriptions": [
+
+    {"name":"Virat Kohli","team":"India","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316605.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"Top-order batter","description":"Virat Kohli is one of the greatest modern-day batters known for consistency and chasing ability."},
+
+    {"name":"Rohit Sharma","team":"India","image_url":"https://www.bcci.tv/domestic/men/players/jasprit-bumrah/9","batting_style":"Right-hand bat","bowling_style":"Right-arm offbreak","playing_role":"Opening batter","description":"Rohit Sharma is an elegant opener known for big scores in limited-overs cricket."},
+
+    {"name":"Jasprit Bumrah","team":"India","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316624.png","batting_style":"Right-hand bat","bowling_style":"Right-arm fast","playing_role":"Bowler","description":"Jasprit Bumrah is a world-class fast bowler known for yorkers and death-over mastery."},
+
+    {"name":"Hardik Pandya","team":"India","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316609.png","batting_style":"Right-hand bat","bowling_style":"Right-arm fast-medium","playing_role":"All-rounder","description":"Hardik Pandya is a powerful all-rounder contributing with both bat and ball."},
+
+    {"name":"KL Rahul","team":"India","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316608.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"Wicketkeeper batter","description":"KL Rahul is a versatile batter capable of anchoring or accelerating innings."},
+
+    {"name":"Shikhar Dhawan","team":"India","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316620.png","batting_style":"Left-hand bat","bowling_style":"Right-arm offbreak","playing_role":"Opening batter","description":"Shikhar Dhawan is an experienced opener known for ICC tournament performances."},
+
+    {"name":"Rishabh Pant","team":"India","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316621.png","batting_style":"Left-hand bat","bowling_style":"Right-arm medium","playing_role":"Wicketkeeper batter","description":"Rishabh Pant is an aggressive wicketkeeper batter known for fearless stroke play."},
+
+    {"name":"Yuzvendra Chahal","team":"India","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316622.png","batting_style":"Right-hand bat","bowling_style":"Right-arm legbreak","playing_role":"Bowler","description":"Chahal is a wrist spinner known for taking wickets in middle overs."},
+
+    {"name":"Bhuvneshwar Kumar","team":"India","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316623.png","batting_style":"Right-hand bat","bowling_style":"Right-arm swing","playing_role":"Bowler","description":"Bhuvneshwar Kumar is known for swing bowling and control."},
+
+    {"name":"Axar Patel","team":"India","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316625.png","batting_style":"Left-hand bat","bowling_style":"Left-arm orthodox","playing_role":"All-rounder","description":"Axar Patel is a spin-bowling all-rounder known for economy and handy batting."},
+
+    {"name":"Babar Azam","team":"Pakistan","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/317000/317029.png","batting_style":"Right-hand bat","bowling_style":"Right-arm offbreak","playing_role":"Top-order batter","description":"Babar Azam is Pakistan’s most consistent batter with elegant stroke play."},
+
+    {"name":"Mohammad Rizwan","team":"Pakistan","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/317000/317030.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"Wicketkeeper batter","description":"Rizwan is known for consistency and adaptability in T20 cricket."},
+
+    {"name":"Shaheen Afridi","team":"Pakistan","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/317000/317034.png","batting_style":"Left-hand bat","bowling_style":"Left-arm fast","playing_role":"Bowler","description":"Shaheen Afridi is a strike fast bowler known for early breakthroughs."},
+
+    {"name":"Shadab Khan","team":"Pakistan","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/317000/317035.png","batting_style":"Right-hand bat","bowling_style":"Right-arm legbreak","playing_role":"All-rounder","description":"Shadab Khan is a leg-spinning all-rounder and key middle-order batter."},
+
+    {"name":"Iftikhar Ahmed","team":"Pakistan","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/317000/317036.png","batting_style":"Right-hand bat","bowling_style":"Right-arm offbreak","playing_role":"All-rounder","description":"Iftikhar Ahmed is a middle-order hitter and part-time spinner."},
+
+    {"name":"Steve Smith","team":"Australia","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316610.png","batting_style":"Right-hand bat","bowling_style":"Right-arm legbreak","playing_role":"Top-order batter","description":"Steve Smith is a highly consistent batter with a unique technique."},
+
+    {"name":"David Warner","team":"Australia","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316611.png","batting_style":"Left-hand bat","bowling_style":"Right-arm legbreak","playing_role":"Opening batter","description":"Warner is an explosive opener known for aggressive starts."},
+
+    {"name":"Pat Cummins","team":"Australia","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316613.png","batting_style":"Right-hand bat","bowling_style":"Right-arm fast","playing_role":"Bowler","description":"Cummins is a leading fast bowler and captain of Australia."},
+
+    {"name":"Mitchell Starc","team":"Australia","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316614.png","batting_style":"Left-hand bat","bowling_style":"Left-arm fast","playing_role":"Bowler","description":"Starc is known for lethal yorkers and pace."},
+
+    {"name":"Josh Hazlewood","team":"Australia","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316615.png","batting_style":"Left-hand bat","bowling_style":"Right-arm fast-medium","playing_role":"Bowler","description":"Hazlewood is known for accuracy and bounce."},
+
+    {"name":"Shubman Gill","team":"India","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316650.png","batting_style":"Right-hand bat","bowling_style":"Right-arm offbreak","playing_role":"Top-order batter","description":"Shubman Gill is a technically sound young opener known for elegant stroke play."},
+
+    {"name":"Suryakumar Yadav","team":"India","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316651.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"Middle-order batter","description":"Suryakumar Yadav is an innovative T20 batter known for 360-degree shot-making."},
+
+    {"name":"Ravindra Jadeja","team":"India","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316652.png","batting_style":"Left-hand bat","bowling_style":"Left-arm orthodox","playing_role":"All-rounder","description":"Ravindra Jadeja is a world-class all-rounder known for fielding, spin, and finishing ability."},
+
+    {"name":"Mohammed Shami","team":"India","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316653.png","batting_style":"Right-hand bat","bowling_style":"Right-arm fast","playing_role":"Bowler","description":"Mohammed Shami is a seam bowler known for accuracy and seam movement."},
+
+    {"name":"Kuldeep Yadav","team":"India","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316654.png","batting_style":"Left-hand bat","bowling_style":"Left-arm chinaman","playing_role":"Bowler","description":"Kuldeep Yadav is a wrist spinner known for variations and wicket-taking ability."},
+
+    {"name":"Fakhar Zaman","team":"Pakistan","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/317000/317040.png","batting_style":"Left-hand bat","bowling_style":"Right-arm offbreak","playing_role":"Opening batter","description":"Fakhar Zaman is an aggressive opener known for attacking stroke play."},
+
+    {"name":"Imad Wasim","team":"Pakistan","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/317000/317041.png","batting_style":"Left-hand bat","bowling_style":"Left-arm orthodox","playing_role":"All-rounder","description":"Imad Wasim is a useful all-rounder known for economical bowling."},
+
+    {"name":"Haris Rauf","team":"Pakistan","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/317000/317042.png","batting_style":"Right-hand bat","bowling_style":"Right-arm fast","playing_role":"Bowler","description":"Haris Rauf is a fast bowler known for pace and death overs."},
+
+    {"name":"Glenn Maxwell","team":"Australia","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316660.png","batting_style":"Right-hand bat","bowling_style":"Right-arm offbreak","playing_role":"All-rounder","description":"Glenn Maxwell is a destructive all-rounder known for power hitting and handy spin."},
+
+    {"name":"Marcus Stoinis","team":"Australia","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316661.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"All-rounder","description":"Marcus Stoinis contributes with both bat and medium pace."},
+
+    {"name":"Alex Carey","team":"Australia","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316662.png","batting_style":"Left-hand bat","bowling_style":"Right-arm medium","playing_role":"Wicketkeeper batter","description":"Alex Carey is a reliable wicketkeeper and middle-order batter."},
+
+    {"name":"Marnus Labuschagne","team":"Australia","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316663.png","batting_style":"Right-hand bat","bowling_style":"Right-arm legbreak","playing_role":"Top-order batter","description":"Labuschagne is known for consistency and concentration."},
+
+    {"name":"Jonny Bairstow","team":"England","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316670.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"Wicketkeeper batter","description":"Bairstow is an aggressive batter and wicketkeeper."},
+
+    {"name":"Jofra Archer","team":"England","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316671.png","batting_style":"Right-hand bat","bowling_style":"Right-arm fast","playing_role":"Bowler","description":"Archer is known for pace and bounce."},
+
+    {"name":"Adil Rashid","team":"England","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316672.png","batting_style":"Right-hand bat","bowling_style":"Right-arm legbreak","playing_role":"Bowler","description":"Adil Rashid is a key leg-spinner for England."},
+
+    {"name":"Devon Conway","team":"New Zealand","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316680.png","batting_style":"Left-hand bat","bowling_style":"Right-arm medium","playing_role":"Top-order batter","description":"Devon Conway is a consistent top-order batter."},
+
+    {"name":"Tim Southee","team":"New Zealand","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316681.png","batting_style":"Right-hand bat","bowling_style":"Right-arm fast-medium","playing_role":"Bowler","description":"Southee is known for swing bowling."},
+
+    {"name":"Mitchell Santner","team":"New Zealand","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316682.png","batting_style":"Left-hand bat","bowling_style":"Left-arm orthodox","playing_role":"All-rounder","description":"Santner is an economical spinner and useful batter."},
+
+    {"name":"Aiden Markram","team":"South Africa","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316690.png","batting_style":"Right-hand bat","bowling_style":"Right-arm offbreak","playing_role":"Top-order batter","description":"Markram is a stylish batter and occasional spinner."},
+
+    {"name":"Temba Bavuma","team":"South Africa","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316691.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"Top-order batter","description":"Bavuma is known for resilience and leadership."},
+
+    {"name":"Keshav Maharaj","team":"South Africa","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316692.png","batting_style":"Right-hand bat","bowling_style":"Left-arm orthodox","playing_role":"Bowler","description":"Keshav Maharaj is a dependable left-arm spinner known for control and accuracy."},
+
+    {"name":"Heinrich Klaasen","team":"South Africa","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316693.png","batting_style":"Right-hand bat","bowling_style":"Right-arm offbreak","playing_role":"Wicketkeeper batter","description":"Klaasen is a powerful middle-order batter and wicketkeeper."},
+
+    {"name":"Rilee Rossouw","team":"South Africa","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316694.png","batting_style":"Left-hand bat","bowling_style":"Right-arm medium","playing_role":"Top-order batter","description":"Rossouw is an aggressive left-handed batter known for big hitting."},
+
+    {"name":"Dwaine Pretorius","team":"South Africa","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316695.png","batting_style":"Right-hand bat","bowling_style":"Right-arm fast-medium","playing_role":"All-rounder","description":"Pretorius contributes with both bat and seam bowling."},
+
+    {"name":"Tabraiz Shamsi","team":"South Africa","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316696.png","batting_style":"Right-hand bat","bowling_style":"Left-arm wrist spin","playing_role":"Bowler","description":"Shamsi is a wicket-taking wrist spinner."},
+
+    {"name":"Dasun Shanaka","team":"Sri Lanka","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316700.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"All-rounder","description":"Shanaka is a powerful middle-order batter and leader."},
+
+    {"name":"Pathum Nissanka","team":"Sri Lanka","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316701.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"Opening batter","description":"Nissanka is a technically sound opener."},
+
+    {"name":"Dushmantha Chameera","team":"Sri Lanka","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316702.png","batting_style":"Right-hand bat","bowling_style":"Right-arm fast","playing_role":"Bowler","description":"Chameera is known for pace and aggressive bowling."},
+
+    {"name":"Maheesh Theekshana","team":"Sri Lanka","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316703.png","batting_style":"Right-hand bat","bowling_style":"Right-arm offbreak","playing_role":"Bowler","description":"Theekshana is a mystery spinner effective in powerplay."},
+
+    {"name":"Charith Asalanka","team":"Sri Lanka","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316704.png","batting_style":"Left-hand bat","bowling_style":"Right-arm offbreak","playing_role":"Middle-order batter","description":"Asalanka is a dependable middle-order batter."},
+
+    {"name":"Shimron Hetmyer","team":"West Indies","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316710.png","batting_style":"Left-hand bat","bowling_style":"Right-arm legbreak","playing_role":"Middle-order batter","description":"Hetmyer is known for aggressive stroke play."},
+
+    {"name":"Rovman Powell","team":"West Indies","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316711.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"All-rounder","description":"Powell is a powerful hitter and useful bowler."},
+
+    {"name":"Kyle Mayers","team":"West Indies","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316712.png","batting_style":"Left-hand bat","bowling_style":"Right-arm medium","playing_role":"All-rounder","description":"Mayers contributes with aggressive batting and seam bowling."},
+
+    {"name":"Akeal Hosein","team":"West Indies","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316713.png","batting_style":"Left-hand bat","bowling_style":"Left-arm orthodox","playing_role":"Bowler","description":"Hosein is an economical spinner in T20 cricket."},
+
+    {"name":"Obed McCoy","team":"West Indies","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316714.png","batting_style":"Right-hand bat","bowling_style":"Left-arm fast-medium","playing_role":"Bowler","description":"McCoy is known for variations and death bowling."},
+
+    {"name":"Hazratullah Zazai","team":"Afghanistan","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316720.png","batting_style":"Left-hand bat","bowling_style":"Right-arm medium","playing_role":"Opening batter","description":"Zazai is an explosive opener known for big hitting."},
+
+    {"name":"Najibullah Zadran","team":"Afghanistan","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316721.png","batting_style":"Left-hand bat","bowling_style":"Right-arm medium","playing_role":"Middle-order batter","description":"Najibullah is a powerful middle-order finisher."},
+
+    {"name":"Mujeeb Ur Rahman","team":"Afghanistan","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316722.png","batting_style":"Right-hand bat","bowling_style":"Right-arm offbreak","playing_role":"Bowler","description":"Mujeeb is a mystery spinner effective in T20 cricket."},
+
+    {"name":"Fareed Ahmad","team":"Afghanistan","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316723.png","batting_style":"Left-hand bat","bowling_style":"Left-arm fast-medium","playing_role":"Bowler","description":"Fareed Ahmad is a left-arm pacer with variations."},
+
+    {"name":"Curtis Campher","team":"Ireland","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316730.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"All-rounder","description":"Campher is a promising all-rounder."},
+
+    {"name":"Andy McBrine","team":"Ireland","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316731.png","batting_style":"Right-hand bat","bowling_style":"Right-arm offbreak","playing_role":"All-rounder","description":"McBrine contributes with spin and lower-order batting."},
+
+    {"name":"George Dockrell","team":"Ireland","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316732.png","batting_style":"Left-hand bat","bowling_style":"Left-arm orthodox","playing_role":"All-rounder","description":"Dockrell is a spin-bowling all-rounder."},
+
+    {"name":"Brandon Glover","team":"Netherlands","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316740.png","batting_style":"Right-hand bat","bowling_style":"Right-arm fast","playing_role":"Bowler","description":"Glover is a fast bowler known for pace."},
+
+    {"name":"Bas de Leede","team":"Netherlands","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316741.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"All-rounder","description":"De Leede is a key all-rounder for Netherlands."},
+
+    {"name":"Max O'Dowd","team":"Netherlands","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316742.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"Opening batter","description":"O'Dowd is a steady opener."},
+
+    {"name":"Paul van Meekeren","team":"Netherlands","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316743.png","batting_style":"Right-hand bat","bowling_style":"Right-arm fast-medium","playing_role":"Bowler","description":"Van Meekeren is a pace bowler known for aggression and energy."},
+
+    {"name":"Teja Nidamanuru","team":"Netherlands","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316744.png","batting_style":"Right-hand bat","bowling_style":"Right-arm offbreak","playing_role":"Middle-order batter","description":"Teja is a reliable middle-order batter for Netherlands."},
+
+    {"name":"Aaron Jones","team":"United States of America","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316750.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"Middle-order batter","description":"Aaron Jones is a key batter for USA known for consistency."},
+
+    {"name":"Steven Taylor","team":"United States of America","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316751.png","batting_style":"Left-hand bat","bowling_style":"Right-arm offbreak","playing_role":"Opening batter","description":"Steven Taylor is an aggressive opener."},
+
+    {"name":"Corey Anderson","team":"United States of America","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316752.png","batting_style":"Left-hand bat","bowling_style":"Left-arm fast-medium","playing_role":"All-rounder","description":"Corey Anderson is an experienced all-rounder with power-hitting ability."},
+
+    {"name":"Jaskaran Malhotra","team":"United States of America","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316753.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"Wicketkeeper batter","description":"Malhotra is known for aggressive batting and wicketkeeping."},
+
+    {"name":"Chirag Suri","team":"United Arab Emirates","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316760.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"Top-order batter","description":"Suri is a dependable top-order batter."},
+
+    {"name":"Rohan Mustafa","team":"United Arab Emirates","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316761.png","batting_style":"Left-hand bat","bowling_style":"Right-arm offbreak","playing_role":"All-rounder","description":"Mustafa is a key all-rounder for UAE."},
+
+    {"name":"Junaid Siddique","team":"United Arab Emirates","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316762.png","batting_style":"Right-hand bat","bowling_style":"Right-arm fast","playing_role":"Bowler","description":"Junaid is a fast bowler known for consistency."},
+
+    {"name":"Richie Berrington","team":"Scotland","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316770.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"Top-order batter","description":"Berrington is an experienced leader and batter."},
+
+    {"name":"George Munsey","team":"Scotland","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316771.png","batting_style":"Left-hand bat","bowling_style":"Right-arm medium","playing_role":"Opening batter","description":"Munsey is an aggressive opener."},
+
+    {"name":"Safyaan Sharif","team":"Scotland","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316772.png","batting_style":"Right-hand bat","bowling_style":"Right-arm fast-medium","playing_role":"Bowler","description":"Sharif is a reliable seam bowler."},
+
+    {"name":"Zeeshan Maqsood","team":"Oman","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316780.png","batting_style":"Left-hand bat","bowling_style":"Right-arm offbreak","playing_role":"All-rounder","description":"Maqsood is an experienced all-rounder."},
+
+    {"name":"Kashyap Prajapati","team":"Oman","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316781.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"Opening batter","description":"Prajapati is a top-order batter."},
+
+    {"name":"Bilal Khan","team":"Oman","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316782.png","batting_style":"Right-hand bat","bowling_style":"Left-arm fast","playing_role":"Bowler","description":"Bilal Khan is a strike bowler for Oman."},
+
+    {"name":"Gerhard Erasmus","team":"Namibia","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316790.png","batting_style":"Right-hand bat","bowling_style":"Right-arm offbreak","playing_role":"All-rounder","description":"Erasmus is the captain and a key all-rounder."},
+
+    {"name":"Jan Frylinck","team":"Namibia","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316791.png","batting_style":"Left-hand bat","bowling_style":"Left-arm medium","playing_role":"All-rounder","description":"Frylinck contributes with both bat and ball."},
+
+    {"name":"JJ Smit","team":"Namibia","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316792.png","batting_style":"Left-hand bat","bowling_style":"Right-arm medium","playing_role":"All-rounder","description":"JJ Smit is known for power hitting and medium pace."},
+
+    {"name":"Navneet Dhaliwal","team":"Canada","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316800.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"Top-order batter","description":"Dhaliwal is a reliable Canadian batter."},
+
+    {"name":"Ravinderpal Singh","team":"Canada","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316801.png","batting_style":"Right-hand bat","bowling_style":"Right-arm medium","playing_role":"Middle-order batter","description":"Ravinderpal is a hard-hitting batter."},
+
+    {"name":"Saad Bin Zafar","team":"Canada","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316802.png","batting_style":"Right-hand bat","bowling_style":"Left-arm orthodox","playing_role":"Bowler","description":"Saad is a key spin bowler."},
+
+    {"name":"Grant Stewart","team":"Italy","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316810.png","batting_style":"Right-hand bat","bowling_style":"Right-arm fast-medium","playing_role":"All-rounder","description":"Stewart is a key all-rounder for Italy."},
+
+    {"name":"Gareth Berg","team":"Italy","image_url":"https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316811.png","batting_style":"Right-hand bat","bowling_style":"Right-arm fast-medium","playing_role":"All-rounder","description":"Berg brings experience as an all-rounder."},
+
+    {
+      "name": "Sanju Samson",
+      "team": "India",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316630.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm medium",
+      "playing_role": "Wicketkeeper batter",
+      "description": "Sanju Samson is an attacking wicketkeeper batter known for elegant stroke play."
+    },
+    {
+      "name": "Deepak Chahar",
+      "team": "India",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316631.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm swing",
+      "playing_role": "Bowler",
+      "description": "Deepak Chahar is known for swing bowling in the powerplay."
+    },
+    {
+      "name": "Arshdeep Singh",
+      "team": "India",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316632.png",
+      "batting_style": "Left-hand bat",
+      "bowling_style": "Left-arm fast-medium",
+      "playing_role": "Bowler",
+      "description": "Arshdeep Singh is a left-arm pacer known for death-over bowling."
+    },
+
+    {
+      "name": "Naseem Shah",
+      "team": "Pakistan",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/317000/317050.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm fast",
+      "playing_role": "Bowler",
+      "description": "Naseem Shah is a young fast bowler known for pace and swing."
+    },
+    {
+      "name": "Mohammad Nawaz",
+      "team": "Pakistan",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/317000/317051.png",
+      "batting_style": "Left-hand bat",
+      "bowling_style": "Left-arm orthodox",
+      "playing_role": "All-rounder",
+      "description": "Nawaz is a spin-bowling all-rounder known for finishing games."
+    },
+
+    {
+      "name": "Cameron Green",
+      "team": "Australia",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316665.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm fast-medium",
+      "playing_role": "All-rounder",
+      "description": "Cameron Green is a tall all-rounder contributing with both bat and ball."
+    },
+    {
+      "name": "Adam Zampa",
+      "team": "Australia",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316666.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm legbreak",
+      "playing_role": "Bowler",
+      "description": "Adam Zampa is a leading leg-spinner in white-ball cricket."
+    },
+
+    {
+      "name": "Liam Livingstone",
+      "team": "England",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316675.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm offbreak",
+      "playing_role": "All-rounder",
+      "description": "Livingstone is known for power hitting and spin versatility."
+    },
+    {
+      "name": "Sam Curran",
+      "team": "England",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316676.png",
+      "batting_style": "Left-hand bat",
+      "bowling_style": "Left-arm medium",
+      "playing_role": "All-rounder",
+      "description": "Sam Curran is a key all-rounder known for death bowling and finishing."
+    },
+
+    {
+      "name": "Lockie Ferguson",
+      "team": "New Zealand",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316685.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm fast",
+      "playing_role": "Bowler",
+      "description": "Ferguson is known for express pace and wicket-taking ability."
+    },
+    {
+      "name": "Glenn Phillips",
+      "team": "New Zealand",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316686.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm offbreak",
+      "playing_role": "Middle-order batter",
+      "description": "Phillips is an explosive batter and excellent fielder."
+    },
+
+    {
+      "name": "Anrich Nortje",
+      "team": "South Africa",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316697.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm fast",
+      "playing_role": "Bowler",
+      "description": "Nortje is one of the fastest bowlers in world cricket."
+    },
+
+    {
+      "name": "Wanindu Hasaranga",
+      "team": "Sri Lanka",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316705.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm legbreak",
+      "playing_role": "All-rounder",
+      "description": "Hasaranga is a world-class leg-spin all-rounder."
+    },
+
+    {
+      "name": "Alzarri Joseph",
+      "team": "West Indies",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316715.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm fast",
+      "playing_role": "Bowler",
+      "description": "Alzarri Joseph is a fast bowler known for bounce and pace."
+    },
+
+    {
+      "name": "Rahmanullah Gurbaz",
+      "team": "Afghanistan",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/316600/316724.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm medium",
+      "playing_role": "Wicketkeeper batter",
+      "description": "Gurbaz is an aggressive opener and wicketkeeper."
+    },
+
+    {
+      "name": "Tilak Varma",
+      "team": "India",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340001.png",
+      "batting_style": "Left-hand bat",
+      "bowling_style": "Right-arm offbreak",
+      "playing_role": "Middle-order batter",
+      "description": "Tilak Varma is a promising young batter known for composure and stroke play."
+    },
+    {
+      "name": "Ruturaj Gaikwad",
+      "team": "India",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340002.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm medium",
+      "playing_role": "Opening batter",
+      "description": "Ruturaj Gaikwad is a technically sound opener known for consistency."
+    },
+
+    {
+      "name": "Abdullah Shafique",
+      "team": "Pakistan",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340003.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm offbreak",
+      "playing_role": "Top-order batter",
+      "description": "Abdullah Shafique is a talented top-order batter with solid technique."
+    },
+    {
+      "name": "Agha Salman",
+      "team": "Pakistan",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340004.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm offbreak",
+      "playing_role": "All-rounder",
+      "description": "Agha Salman is a dependable all-rounder contributing with bat and spin."
+    },
+
+    {
+      "name": "Travis Head",
+      "team": "Australia",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340005.png",
+      "batting_style": "Left-hand bat",
+      "bowling_style": "Right-arm offbreak",
+      "playing_role": "Top-order batter",
+      "description": "Travis Head is an aggressive batter known for attacking starts."
+    },
+    {
+      "name": "Josh Inglis",
+      "team": "Australia",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340006.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm medium",
+      "playing_role": "Wicketkeeper batter",
+      "description": "Josh Inglis is a versatile wicketkeeper batter."
+    },
+
+    {
+      "name": "Reece Topley",
+      "team": "England",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340007.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Left-arm fast-medium",
+      "playing_role": "Bowler",
+      "description": "Reece Topley is a left-arm pacer known for bounce and accuracy."
+    },
+    {
+      "name": "Harry Brook",
+      "team": "England",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340008.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm medium",
+      "playing_role": "Top-order batter",
+      "description": "Harry Brook is a rising star known for aggressive batting."
+    },
+
+    {
+      "name": "Daryl Mitchell",
+      "team": "New Zealand",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340009.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm medium",
+      "playing_role": "All-rounder",
+      "description": "Daryl Mitchell is a dependable middle-order all-rounder."
+    },
+    {
+      "name": "Ish Sodhi",
+      "team": "New Zealand",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340010.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm legbreak",
+      "playing_role": "Bowler",
+      "description": "Ish Sodhi is a leg-spinner known for wicket-taking ability."
+    },
+
+    {
+      "name": "Quinton de Kock",
+      "team": "South Africa",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340011.png",
+      "batting_style": "Left-hand bat",
+      "bowling_style": "Right-arm medium",
+      "playing_role": "Wicketkeeper batter",
+      "description": "Quinton de Kock is an explosive opener and wicketkeeper."
+    },
+
+    {
+      "name": "Kusal Perera",
+      "team": "Sri Lanka",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340012.png",
+      "batting_style": "Left-hand bat",
+      "bowling_style": "Right-arm medium",
+      "playing_role": "Wicketkeeper batter",
+      "description": "Kusal Perera is an aggressive top-order batter."
+    },
+
+    {
+      "name": "Brandon King",
+      "team": "West Indies",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340013.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm medium",
+      "playing_role": "Opening batter",
+      "description": "Brandon King is a consistent opening batter."
+    },
+
+    {
+      "name": "Azmatullah Omarzai",
+      "team": "Afghanistan",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340014.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm fast-medium",
+      "playing_role": "All-rounder",
+      "description": "Omarzai is a fast-bowling all-rounder with strong hitting ability."
+    },
+
+    {
+      "name": "Mark Adair",
+      "team": "Ireland",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340015.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm fast-medium",
+      "playing_role": "All-rounder",
+      "description": "Mark Adair is a key all-rounder for Ireland."
+    },
+
+    {
+      "name": "Logan van Beek",
+      "team": "Netherlands",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340016.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm fast-medium",
+      "playing_role": "All-rounder",
+      "description": "Van Beek is known for clutch performances."
+    },
+
+    {
+      "name": "Ali Khan",
+      "team": "United States of America",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340017.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm fast",
+      "playing_role": "Bowler",
+      "description": "Ali Khan is a fast bowler known for pace and aggression."
+    },
+
+    {
+      "name": "Muhammad Waseem",
+      "team": "United Arab Emirates",
+      "image_url": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_w_1200,q_60/lsci/db/PICTURES/CMS/340000/340018.png",
+      "batting_style": "Right-hand bat",
+      "bowling_style": "Right-arm medium",
+      "playing_role": "Top-order batter",
+      "description": "Muhammad Waseem is a leading batter for UAE."
+    }
+
+
+  ]
+}

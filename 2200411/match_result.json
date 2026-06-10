@@ -1,0 +1,56 @@
+{
+  "matchSummary": [
+    {"team1":"India","team2":"Pakistan","winner":"India","margin":"7 wickets","ground":"Mumbai","matchDate":"Feb 10, 2026","scorecard":"Match 1"},
+    {"team1":"Australia","team2":"England","winner":"Australia","margin":"15 runs","ground":"Delhi","matchDate":"Feb 11, 2026","scorecard":"Match 2"},
+    {"team1":"New Zealand","team2":"South Africa","winner":"New Zealand","margin":"5 wickets","ground":"Chennai","matchDate":"Feb 12, 2026","scorecard":"Match 3"},
+    {"team1":"Sri Lanka","team2":"Bangladesh","winner":"Sri Lanka","margin":"22 runs","ground":"Colombo","matchDate":"Feb 13, 2026","scorecard":"Match 4"},
+    {"team1":"West Indies","team2":"Afghanistan","winner":"West Indies","margin":"3 wickets","ground":"Bangalore","matchDate":"Feb 14, 2026","scorecard":"Match 5"},
+    
+    {"team1":"India","team2":"Australia","winner":"India","margin":"10 runs","ground":"Kolkata","matchDate":"Feb 15, 2026","scorecard":"Match 6"},
+    {"team1":"England","team2":"South Africa","winner":"England","margin":"6 wickets","ground":"Delhi","matchDate":"Feb 16, 2026","scorecard":"Match 7"},
+    {"team1":"Pakistan","team2":"Bangladesh","winner":"Pakistan","margin":"30 runs","ground":"Lahore","matchDate":"Feb 17, 2026","scorecard":"Match 8"},
+    {"team1":"New Zealand","team2":"Sri Lanka","winner":"New Zealand","margin":"4 wickets","ground":"Auckland","matchDate":"Feb 18, 2026","scorecard":"Match 9"},
+    {"team1":"Afghanistan","team2":"Netherlands","winner":"Afghanistan","margin":"18 runs","ground":"Dubai","matchDate":"Feb 19, 2026","scorecard":"Match 10"},
+    
+    {"team1":"India","team2":"England","winner":"India","margin":"12 runs","ground":"Mumbai","matchDate":"Feb 20, 2026","scorecard":"Match 11"},
+    {"team1":"Australia","team2":"Pakistan","winner":"Australia","margin":"5 wickets","ground":"Sydney","matchDate":"Feb 21, 2026","scorecard":"Match 12"},
+    {"team1":"South Africa","team2":"Sri Lanka","winner":"South Africa","margin":"25 runs","ground":"Cape Town","matchDate":"Feb 22, 2026","scorecard":"Match 13"},
+    {"team1":"New Zealand","team2":"Bangladesh","winner":"New Zealand","margin":"8 wickets","ground":"Wellington","matchDate":"Feb 23, 2026","scorecard":"Match 14"},
+    {"team1":"West Indies","team2":"Netherlands","winner":"West Indies","margin":"40 runs","ground":"Kingston","matchDate":"Feb 24, 2026","scorecard":"Match 15"},
+    
+    {"team1":"India","team2":"South Africa","winner":"India","margin":"3 wickets","ground":"Chennai","matchDate":"Feb 25, 2026","scorecard":"Match 16"},
+    {"team1":"England","team2":"Australia","winner":"England","margin":"2 runs","ground":"London","matchDate":"Feb 26, 2026","scorecard":"Match 17"},
+    {"team1":"Pakistan","team2":"Sri Lanka","winner":"Sri Lanka","margin":"6 wickets","ground":"Colombo","matchDate":"Feb 27, 2026","scorecard":"Match 18"},
+    {"team1":"Bangladesh","team2":"Afghanistan","winner":"Afghanistan","margin":"9 runs","ground":"Dhaka","matchDate":"Feb 28, 2026","scorecard":"Match 19"},
+    {"team1":"New Zealand","team2":"West Indies","winner":"West Indies","margin":"7 wickets","ground":"Trinidad","matchDate":"Mar 01, 2026","scorecard":"Match 20"},
+    
+    {"team1":"India","team2":"New Zealand","winner":"India","margin":"14 runs","ground":"Delhi","matchDate":"Mar 02, 2026","scorecard":"Match 21"},
+    {"team1":"Australia","team2":"South Africa","winner":"Australia","margin":"11 runs","ground":"Perth","matchDate":"Mar 03, 2026","scorecard":"Match 22"},
+    {"team1":"England","team2":"Bangladesh","winner":"England","margin":"20 runs","ground":"Manchester","matchDate":"Mar 04, 2026","scorecard":"Match 23"},
+    {"team1":"Pakistan","team2":"Afghanistan","winner":"Pakistan","margin":"5 wickets","ground":"Karachi","matchDate":"Mar 05, 2026","scorecard":"Match 24"},
+    {"team1":"Sri Lanka","team2":"Netherlands","winner":"Sri Lanka","margin":"35 runs","ground":"Galle","matchDate":"Mar 06, 2026","scorecard":"Match 25"},
+    
+    {"team1":"India","team2":"West Indies","winner":"India","margin":"8 wickets","ground":"Mumbai","matchDate":"Mar 07, 2026","scorecard":"Match 26"},
+    {"team1":"Australia","team2":"New Zealand","winner":"New Zealand","margin":"3 wickets","ground":"Melbourne","matchDate":"Mar 08, 2026","scorecard":"Match 27"},
+    {"team1":"England","team2":"Sri Lanka","winner":"England","margin":"16 runs","ground":"Leeds","matchDate":"Mar 09, 2026","scorecard":"Match 28"},
+    {"team1":"Pakistan","team2":"South Africa","winner":"South Africa","margin":"4 wickets","ground":"Johannesburg","matchDate":"Mar 10, 2026","scorecard":"Match 29"},
+    {"team1":"Bangladesh","team2":"Netherlands","winner":"Bangladesh","margin":"12 runs","ground":"Dhaka","matchDate":"Mar 11, 2026","scorecard":"Match 30"},
+    
+    {"team1":"India","team2":"Bangladesh","winner":"India","margin":"9 wickets","ground":"Kolkata","matchDate":"Mar 12, 2026","scorecard":"Match 31"},
+    {"team1":"Australia","team2":"Sri Lanka","winner":"Australia","margin":"7 runs","ground":"Sydney","matchDate":"Mar 13, 2026","scorecard":"Match 32"},
+    {"team1":"England","team2":"New Zealand","winner":"New Zealand","margin":"5 wickets","ground":"Auckland","matchDate":"Mar 14, 2026","scorecard":"Match 33"},
+    {"team1":"Pakistan","team2":"West Indies","winner":"West Indies","margin":"6 wickets","ground":"Barbados","matchDate":"Mar 15, 2026","scorecard":"Match 34"},
+    {"team1":"South Africa","team2":"Afghanistan","winner":"South Africa","margin":"18 runs","ground":"Durban","matchDate":"Mar 16, 2026","scorecard":"Match 35"},
+    
+    {"team1":"India","team2":"Sri Lanka","winner":"India","margin":"13 runs","ground":"Chennai","matchDate":"Mar 17, 2026","scorecard":"Match 36"},
+    {"team1":"Australia","team2":"Bangladesh","winner":"Australia","margin":"22 runs","ground":"Adelaide","matchDate":"Mar 18, 2026","scorecard":"Match 37"},
+    {"team1":"England","team2":"Pakistan","winner":"England","margin":"4 wickets","ground":"London","matchDate":"Mar 19, 2026","scorecard":"Match 38"},
+    {"team1":"New Zealand","team2":"Netherlands","winner":"New Zealand","margin":"10 wickets","ground":"Wellington","matchDate":"Mar 20, 2026","scorecard":"Match 39"},
+    {"team1":"West Indies","team2":"South Africa","winner":"South Africa","margin":"6 runs","ground":"Cape Town","matchDate":"Mar 21, 2026","scorecard":"Match 40"},
+    
+    {"team1":"India","team2":"Australia","winner":"India","margin":"6 wickets","ground":"Ahmedabad","matchDate":"Mar 22, 2026","scorecard":"Semi Final 1"},
+    {"team1":"England","team2":"New Zealand","winner":"New Zealand","margin":"3 wickets","ground":"Delhi","matchDate":"Mar 23, 2026","scorecard":"Semi Final 2"},
+    
+    {"team1":"India","team2":"New Zealand","winner":"India","margin":"4 wickets","ground":"Ahmedabad","matchDate":"Mar 25, 2026","scorecard":"Final"}
+  ]
+}

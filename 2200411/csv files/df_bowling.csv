@@ -1,0 +1,128 @@
+match,match_id,bowlingTeam,bowlerName,overs,maidens,runs,wickets,economy,dots,fours,sixes,wides,noBalls
+Match 1,1,Pakistan,Shaheen Afridi,4.0,0,32,2,8.0,10,3,1,2,0
+Match 1,1,Pakistan,Naseem Shah,4.0,0,28,1,7.0,12,2,0,1,0
+Match 1,1,Netherlands,Logan van Beek,4.0,0,30,3,7.5,11,2,1,0,0
+Match 2,2,West Indies,Alzarri Joseph,4.0,0,35,2,8.75,9,4,1,1,0
+Match 2,2,Scotland,Mark Watt,4.0,0,22,3,5.5,14,1,0,0,0
+Match 3,3,USA,Ali Khan,4.0,0,40,1,10.0,8,5,2,2,0
+Match 3,3,India,Jasprit Bumrah,4.0,1,18,3,4.5,16,1,0,0,0
+Match 4,4,New Zealand,Trent Boult,4.0,0,25,2,6.25,13,2,0,1,0
+Match 5,5,England,Jofra Archer,4.0,0,27,2,6.75,12,2,1,0,0
+Match 6,6,Sri Lanka,Maheesh Theekshana,4.0,0,20,3,5.0,15,1,0,1,0
+Match 7,7,Scotland,Brad Wheal,4.0,0,29,2,7.25,11,3,1,1,0
+Match 8,8,Zimbabwe,Blessing Muzarabani,4.0,0,24,2,6.0,13,2,0,0,0
+Match 9,9,South Africa,Kagiso Rabada,4.0,0,31,3,7.75,10,3,1,2,0
+Match 10,10,Netherlands,Paul van Meekeren,4.0,0,26,2,6.5,12,2,1,1,0
+Match 11,11,New Zealand,Tim Southee,4.0,0,28,2,7.0,11,3,1,1,0
+Match 11,11,UAE,Junaid Siddique,4.0,0,34,1,8.5,9,4,1,2,0
+Match 12,12,Pakistan,Shaheen Afridi,4.0,0,29,3,7.25,12,2,1,1,0
+Match 12,12,USA,Saurabh Netravalkar,4.0,0,31,2,7.75,10,3,1,1,0
+Match 13,13,South Africa,Kagiso Rabada,4.0,0,27,2,6.75,13,2,0,1,0
+Match 13,13,Afghanistan,Rashid Khan,4.0,0,22,3,5.5,14,1,0,0,0
+Match 14,14,Australia,Mitchell Starc,4.0,0,30,2,7.5,11,3,1,2,0
+Match 14,14,Ireland,Joshua Little,4.0,0,26,2,6.5,12,2,1,1,0
+Match 15,15,England,Adil Rashid,4.0,0,24,3,6.0,15,1,0,0,0
+Match 15,15,West Indies,Akeal Hosein,4.0,0,28,1,7.0,11,3,1,1,0
+Match 16,16,Sri Lanka,Wanindu Hasaranga,4.0,0,21,3,5.25,14,1,0,1,0
+Match 16,16,Oman,Bilal Khan,4.0,0,33,2,8.25,10,4,1,2,0
+Match 17,17,Italy,Grant Stewart,4.0,0,35,1,8.75,9,5,1,1,0
+Match 17,17,Nepal,Sandeep Lamichhane,4.0,0,23,3,5.75,13,2,0,0,0
+Match 18,18,India,Jasprit Bumrah,4.0,1,19,3,4.75,17,1,0,0,0
+Match 18,18,Namibia,David Wiese,4.0,0,32,1,8.0,10,4,1,2,0
+Match 19,19,Australia,Pat Cummins,4.0,0,28,2,7.0,12,2,1,1,0
+Match 19,19,Zimbabwe,Blessing Muzarabani,4.0,0,31,2,7.75,11,3,1,1,0
+Match 20,20,Canada,Saad Bin Zafar,4.0,0,27,2,6.75,12,2,0,1,0
+Match 20,20,UAE,Zahoor Khan,4.0,0,29,2,7.25,11,3,1,1,0
+Match 21,21,Netherlands,Paul van Meekeren,4.0,0,27,2,6.75,12,2,1,1,0
+Match 21,21,USA,Ali Khan,4.0,0,35,1,8.75,9,4,2,2,0
+Match 22,22,Ireland,Joshua Little,4.0,0,26,2,6.5,12,2,1,1,0
+Match 22,22,Oman,Bilal Khan,4.0,0,31,2,7.75,10,3,1,1,0
+Match 23,23,England,Jofra Archer,4.0,0,28,2,7.0,11,3,1,1,0
+Match 23,23,Scotland,Mark Watt,4.0,0,24,3,6.0,14,1,0,0,0
+Match 24,24,New Zealand,Trent Boult,4.0,0,25,2,6.25,13,2,0,1,0
+Match 24,24,South Africa,Kagiso Rabada,4.0,0,29,2,7.25,11,3,1,1,0
+Match 25,25,West Indies,Alzarri Joseph,4.0,0,33,2,8.25,10,4,1,1,0
+Match 25,25,Nepal,Sandeep Lamichhane,4.0,0,22,3,5.5,14,1,0,0,0
+Match 26,26,Namibia,David Wiese,4.0,0,30,2,7.5,11,3,1,1,0
+Match 26,26,USA,Saurabh Netravalkar,4.0,0,28,2,7.0,12,2,1,1,0
+Match 27,27,India,Jasprit Bumrah,4.0,1,20,3,5.0,16,1,0,0,0
+Match 27,27,Pakistan,Shaheen Afridi,4.0,0,32,2,8.0,10,4,1,2,0
+Match 28,28,Afghanistan,Rashid Khan,4.0,0,23,3,5.75,14,1,0,0,0
+Match 28,28,UAE,Zahoor Khan,4.0,0,34,1,8.5,9,4,2,1,0
+Match 29,29,England,Adil Rashid,4.0,0,26,2,6.5,12,2,1,1,0
+Match 29,29,Italy,Grant Stewart,4.0,0,36,1,9.0,8,5,2,2,0
+Match 30,30,Sri Lanka,Wanindu Hasaranga,4.0,0,24,3,6.0,13,2,0,1,0
+Match 30,30,Australia,Mitchell Starc,4.0,0,31,2,7.75,11,3,1,1,0
+Match 31,31,Zimbabwe,Blessing Muzarabani,4.0,0,29,2,7.25,11,3,1,1,0
+Match 31,31,Ireland,Joshua Little,4.0,0,27,2,6.75,12,2,1,1,0
+Match 32,32,Nepal,Sandeep Lamichhane,4.0,0,24,3,6.0,13,2,0,0,0
+Match 32,32,Scotland,Mark Watt,4.0,0,28,2,7.0,11,3,1,1,0
+Match 33,33,South Africa,Kagiso Rabada,4.0,0,30,2,7.5,11,3,1,1,0
+Match 33,33,UAE,Zahoor Khan,4.0,0,33,1,8.25,9,4,2,2,0
+Match 34,34,Namibia,David Wiese,4.0,0,28,2,7.0,12,2,1,1,0
+Match 34,34,Pakistan,Shaheen Afridi,4.0,0,31,2,7.75,10,4,1,2,0
+Match 35,35,India,Jasprit Bumrah,4.0,1,18,3,4.5,17,1,0,0,0
+Match 35,35,Netherlands,Paul van Meekeren,4.0,0,30,1,7.5,10,4,1,1,0
+Match 36,36,West Indies,Alzarri Joseph,4.0,0,34,2,8.5,9,4,2,1,0
+Match 36,36,Italy,Grant Stewart,4.0,0,36,1,9.0,8,5,2,2,0
+Match 37,37,Sri Lanka,Wanindu Hasaranga,4.0,0,23,3,5.75,14,1,0,0,0
+Match 37,37,Zimbabwe,Blessing Muzarabani,4.0,0,32,2,8.0,10,4,1,1,0
+Match 38,38,Afghanistan,Rashid Khan,4.0,0,22,3,5.5,14,1,0,0,0
+Match 38,38,Canada,Saad Bin Zafar,4.0,0,29,2,7.25,11,3,1,1,0
+Match 39,39,Australia,Mitchell Starc,4.0,0,28,2,7.0,12,2,1,1,0
+Match 39,39,Oman,Bilal Khan,4.0,0,33,2,8.25,9,4,2,2,0
+Match 40,40,New Zealand,Trent Boult,4.0,0,26,2,6.5,12,2,1,1,0
+Match 40,40,Pakistan,Shaheen Afridi,4.0,0,34,2,8.5,9,4,2,2,0
+Match 41,41,New Zealand,Trent Boult,4.0,0,27,2,6.75,12,2,1,1,0
+Match 41,41,Pakistan,Shaheen Afridi,4.0,0,33,2,8.25,10,4,1,2,0
+Match 42,42,Sri Lanka,Wanindu Hasaranga,4.0,0,25,3,6.25,13,2,0,1,0
+Match 42,42,England,Adil Rashid,4.0,0,28,2,7.0,11,3,1,1,0
+Match 43,43,India,Jasprit Bumrah,4.0,1,21,3,5.25,16,1,0,0,0
+Match 43,43,South Africa,Kagiso Rabada,4.0,0,30,2,7.5,11,3,1,1,0
+Match 44,44,West Indies,Alzarri Joseph,4.0,0,34,2,8.5,9,4,2,1,0
+Match 44,44,Zimbabwe,Blessing Muzarabani,4.0,0,29,2,7.25,11,3,1,1,0
+Match 45,45,England,Jofra Archer,4.0,0,27,2,6.75,12,2,1,1,0
+Match 45,45,Pakistan,Shaheen Afridi,4.0,0,32,2,8.0,10,4,1,2,0
+Match 46,46,New Zealand,Mitchell Santner,4.0,0,22,3,5.5,14,1,0,0,0
+Match 46,46,Sri Lanka,Maheesh Theekshana,4.0,0,30,1,7.5,11,3,1,1,0
+Match 47,47,South Africa,Anrich Nortje,4.0,0,28,2,7.0,12,2,1,1,0
+Match 47,47,West Indies,Alzarri Joseph,4.0,0,36,1,9.0,8,5,2,2,0
+Match 48,48,India,Jasprit Bumrah,4.0,0,24,2,6.0,13,2,1,1,0
+Match 48,48,Zimbabwe,Blessing Muzarabani,4.0,0,40,1,10.0,8,6,2,2,0
+Match 49,49,England,Reece Topley,4.0,0,26,2,6.5,12,2,1,1,0
+Match 49,49,New Zealand,Trent Boult,4.0,0,31,2,7.75,10,4,1,1,0
+Match 50,50,Pakistan,Shaheen Afridi,4.0,0,34,2,8.5,10,4,2,2,0
+Match 50,50,Sri Lanka,Wanindu Hasaranga,4.0,0,29,2,7.25,11,3,1,1,0
+Match 51,51,South Africa,Kagiso Rabada,4.0,0,27,2,6.75,12,2,1,1,0
+Match 51,51,Zimbabwe,Sikandar Raza,4.0,0,30,1,7.5,11,3,1,1,0
+Match 52,52,India,Jasprit Bumrah,4.0,0,28,2,7.0,12,2,1,1,0
+Match 52,52,India,Hardik Pandya,4.0,0,40,1,10.0,8,4,2,2,0
+Match 52,52,India,Arshdeep Singh,4.0,0,38,0,9.5,9,4,2,3,0
+Match 52,52,India,Axar Patel,4.0,0,30,0,7.5,10,3,1,0,0
+Match 52,52,India,Varun Chakaravarthy,4.0,0,32,1,8.0,10,3,1,0,0
+Match 52,52,West Indies,Jason Holder,4.0,0,45,2,11.25,6,5,2,1,0
+Match 52,52,West Indies,Akeal Hosein,4.0,0,30,1,7.5,11,2,1,0,0
+Match 52,52,West Indies,Alzarri Joseph,4.0,0,42,1,10.5,7,4,3,2,0
+Match 52,52,West Indies,Romario Shepherd,4.0,0,50,0,12.5,5,6,3,3,0
+Match 52,52,West Indies,Gudakesh Motie,3.2,0,32,1,9.6,6,3,2,1,0
+Semi Final 1,101,New Zealand,Matt Henry,4.0,0,35,1,8.75,9,3,2,1,0
+Semi Final 1,101,New Zealand,Lockie Ferguson,4.0,0,38,1,9.5,7,4,2,2,0
+Semi Final 1,101,New Zealand,Mitchell Santner,4.0,0,30,2,7.5,10,2,1,0,0
+Semi Final 1,101,New Zealand,James Neesham,4.0,0,33,1,8.25,8,3,1,1,0
+Semi Final 1,101,New Zealand,Rachin Ravindra,4.0,0,33,1,8.25,8,3,1,0,0
+Semi Final 1,101,South Africa,Kagiso Rabada,4.0,0,45,0,11.25,6,5,3,2,0
+Semi Final 1,101,South Africa,Anrich Nortje,4.0,0,42,0,10.5,7,4,3,1,0
+Semi Final 1,101,South Africa,Keshav Maharaj,4.0,0,42,1,10.5,6,4,3,1,0
+Semi Final 1,101,South Africa,Marco Jansen,4.0,0,40,0,10.0,7,4,2,1,0
+Semi Final 2,102,India,Jasprit Bumrah,4.0,0,40,2,10.0,8,5,2,1,0
+Semi Final 2,102,India,Hardik Pandya,4.0,0,45,1,11.25,7,4,3,2,0
+Semi Final 2,102,India,Arshdeep Singh,4.0,0,42,1,10.5,7,4,2,2,0
+Semi Final 2,102,India,Axar Patel,4.0,0,38,1,9.5,8,3,2,1,0
+Semi Final 2,102,India,Varun Chakaravarthy,4.0,0,45,1,11.25,7,4,3,2,0
+Semi Final 2,102,England,Jofra Archer,4.0,0,55,1,13.75,5,6,3,2,0
+Semi Final 2,102,England,Adil Rashid,4.0,0,48,1,12.0,6,5,3,1,0
+Final,103,India,Jasprit Bumrah,4.0,0,20,3,5.0,14,1,0,0,0
+Final,103,India,Axar Patel,4.0,0,30,2,7.5,10,3,1,1,0
+Final,103,India,Arshdeep Singh,4.0,0,35,1,8.75,9,3,2,2,0
+Final,103,New Zealand,Matt Henry,4.0,0,50,1,12.5,6,5,4,2,0
+Final,103,New Zealand,Mitchell Santner,4.0,0,45,1,11.25,7,4,3,1,0

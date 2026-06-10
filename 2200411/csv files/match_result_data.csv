@@ -1,0 +1,44 @@
+team1,team2,winner,margin,ground,matchDate,match_id
+India,Pakistan,India,7 wickets,Mumbai,"Feb 10, 2026",Match 1
+Australia,England,Australia,15 runs,Delhi,"Feb 11, 2026",Match 2
+New Zealand,South Africa,New Zealand,5 wickets,Chennai,"Feb 12, 2026",Match 3
+Sri Lanka,Bangladesh,Sri Lanka,22 runs,Colombo,"Feb 13, 2026",Match 4
+West Indies,Afghanistan,West Indies,3 wickets,Bangalore,"Feb 14, 2026",Match 5
+India,Australia,India,10 runs,Kolkata,"Feb 15, 2026",Match 6
+England,South Africa,England,6 wickets,Delhi,"Feb 16, 2026",Match 7
+Pakistan,Bangladesh,Pakistan,30 runs,Lahore,"Feb 17, 2026",Match 8
+New Zealand,Sri Lanka,New Zealand,4 wickets,Auckland,"Feb 18, 2026",Match 9
+Afghanistan,Netherlands,Afghanistan,18 runs,Dubai,"Feb 19, 2026",Match 10
+India,England,India,12 runs,Mumbai,"Feb 20, 2026",Match 11
+Australia,Pakistan,Australia,5 wickets,Sydney,"Feb 21, 2026",Match 12
+South Africa,Sri Lanka,South Africa,25 runs,Cape Town,"Feb 22, 2026",Match 13
+New Zealand,Bangladesh,New Zealand,8 wickets,Wellington,"Feb 23, 2026",Match 14
+West Indies,Netherlands,West Indies,40 runs,Kingston,"Feb 24, 2026",Match 15
+India,South Africa,India,3 wickets,Chennai,"Feb 25, 2026",Match 16
+England,Australia,England,2 runs,London,"Feb 26, 2026",Match 17
+Pakistan,Sri Lanka,Sri Lanka,6 wickets,Colombo,"Feb 27, 2026",Match 18
+Bangladesh,Afghanistan,Afghanistan,9 runs,Dhaka,"Feb 28, 2026",Match 19
+New Zealand,West Indies,West Indies,7 wickets,Trinidad,"Mar 01, 2026",Match 20
+India,New Zealand,India,14 runs,Delhi,"Mar 02, 2026",Match 21
+Australia,South Africa,Australia,11 runs,Perth,"Mar 03, 2026",Match 22
+England,Bangladesh,England,20 runs,Manchester,"Mar 04, 2026",Match 23
+Pakistan,Afghanistan,Pakistan,5 wickets,Karachi,"Mar 05, 2026",Match 24
+Sri Lanka,Netherlands,Sri Lanka,35 runs,Galle,"Mar 06, 2026",Match 25
+India,West Indies,India,8 wickets,Mumbai,"Mar 07, 2026",Match 26
+Australia,New Zealand,New Zealand,3 wickets,Melbourne,"Mar 08, 2026",Match 27
+England,Sri Lanka,England,16 runs,Leeds,"Mar 09, 2026",Match 28
+Pakistan,South Africa,South Africa,4 wickets,Johannesburg,"Mar 10, 2026",Match 29
+Bangladesh,Netherlands,Bangladesh,12 runs,Dhaka,"Mar 11, 2026",Match 30
+India,Bangladesh,India,9 wickets,Kolkata,"Mar 12, 2026",Match 31
+Australia,Sri Lanka,Australia,7 runs,Sydney,"Mar 13, 2026",Match 32
+England,New Zealand,New Zealand,5 wickets,Auckland,"Mar 14, 2026",Match 33
+Pakistan,West Indies,West Indies,6 wickets,Barbados,"Mar 15, 2026",Match 34
+South Africa,Afghanistan,South Africa,18 runs,Durban,"Mar 16, 2026",Match 35
+India,Sri Lanka,India,13 runs,Chennai,"Mar 17, 2026",Match 36
+Australia,Bangladesh,Australia,22 runs,Adelaide,"Mar 18, 2026",Match 37
+England,Pakistan,England,4 wickets,London,"Mar 19, 2026",Match 38
+New Zealand,Netherlands,New Zealand,10 wickets,Wellington,"Mar 20, 2026",Match 39
+West Indies,South Africa,South Africa,6 runs,Cape Town,"Mar 21, 2026",Match 40
+India,Australia,India,6 wickets,Ahmedabad,"Mar 22, 2026",Semi Final 1
+England,New Zealand,New Zealand,3 wickets,Delhi,"Mar 23, 2026",Semi Final 2
+India,New Zealand,India,4 wickets,Ahmedabad,"Mar 25, 2026",Final

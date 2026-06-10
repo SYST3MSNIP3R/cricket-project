@@ -1,0 +1,3562 @@
+[
+  {
+    "match": "Match 3",
+    "team1": "India",
+    "team2": "USA",
+    "venue": "Dallas",
+    "result": "India won",
+    "topBatters": {
+      "India": {
+        "bestScore": 52,
+        "players": [
+          {
+            "playerName": "Rohit Sharma",
+            "runs": 52,
+            "strikeRate": 144.4,
+            "fours": 6,
+            "sixes": 2,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Virat Kohli",
+            "runs": 48,
+            "strikeRate": 141.1,
+            "fours": 5,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Suryakumar Yadav",
+            "runs": 30,
+            "strikeRate": 166.6,
+            "fours": 3,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Hardik Pandya",
+            "runs": 15,
+            "strikeRate": 150.0,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Rishabh Pant",
+            "runs": 12,
+            "strikeRate": 150.0,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "USA": {
+        "bestScore": 35,
+        "players": [
+          {
+            "playerName": "Monank Patel",
+            "runs": 35,
+            "strikeRate": 140.0,
+            "fours": 4,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Aaron Jones",
+            "runs": 28,
+            "strikeRate": 140.0,
+            "fours": 2,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Steven Taylor",
+            "runs": 24,
+            "strikeRate": 80.0,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Corey Anderson",
+            "runs": 15,
+            "strikeRate": 125.0,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Andries Gous",
+            "runs": 12,
+            "strikeRate": 120.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 5",
+    "team1": "England",
+    "team2": "Nepal",
+    "venue": "Trinidad",
+    "result": "England won",
+    "topBatters": {
+      "England": {
+        "bestScore": 73,
+        "players": [
+          {
+            "playerName": "Jos Buttler",
+            "runs": 73,
+            "strikeRate": 162.2,
+            "fours": 8,
+            "sixes": 3,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Phil Salt",
+            "runs": 41,
+            "strikeRate": 146.4,
+            "fours": 5,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Jonny Bairstow",
+            "runs": 35,
+            "strikeRate": 145.8,
+            "fours": 4,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Harry Brook",
+            "runs": 22,
+            "strikeRate": 157.1,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Liam Livingstone",
+            "runs": 15,
+            "strikeRate": 166.6,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Nepal": {
+        "bestScore": 42,
+        "players": [
+          {
+            "playerName": "Rohit Paudel",
+            "runs": 42,
+            "strikeRate": 123.5,
+            "fours": 3,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Kushal Bhurtel",
+            "runs": 28,
+            "strikeRate": 127.2,
+            "fours": 4,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Kushal Malla",
+            "runs": 25,
+            "strikeRate": 138.8,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Dipendra Singh Airee",
+            "runs": 18,
+            "strikeRate": 150.0,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Aasif Sheikh",
+            "runs": 16,
+            "strikeRate": 114.2,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 7",
+    "team1": "Italy",
+    "team2": "Scotland",
+    "venue": "Guyana",
+    "result": "Scotland won",
+    "topBatters": {
+      "Italy": {
+        "bestScore": 30,
+        "players": [
+          {
+            "playerName": "Emilio Gay",
+            "runs": 30,
+            "strikeRate": 115.3,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Grant Stewart",
+            "runs": 25,
+            "strikeRate": 147.0,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Marcus Campopiano",
+            "runs": 22,
+            "strikeRate": 122.2,
+            "fours": 3,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Harry Manenti",
+            "runs": 18,
+            "strikeRate": 120.0,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Justin Mosca",
+            "runs": 14,
+            "strikeRate": 116.6,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Scotland": {
+        "bestScore": 58,
+        "players": [
+          {
+            "playerName": "George Munsey",
+            "runs": 58,
+            "strikeRate": 156.7,
+            "fours": 7,
+            "sixes": 2,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Michael Jones",
+            "runs": 36,
+            "strikeRate": 128.5,
+            "fours": 4,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Brandon McMullen",
+            "runs": 22,
+            "strikeRate": 122.2,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Richie Berrington",
+            "runs": 18,
+            "strikeRate": 120.0,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Matthew Cross",
+            "runs": 10,
+            "strikeRate": 125.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 8",
+    "team1": "Oman",
+    "team2": "Zimbabwe",
+    "venue": "Guyana",
+    "result": "Zimbabwe won",
+    "topBatters": {
+      "Oman": {
+        "bestScore": 34,
+        "players": [
+          {
+            "playerName": "Kashyap Prajapati",
+            "runs": 34,
+            "strikeRate": 121.4,
+            "fours": 4,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Aqib Ilyas",
+            "runs": 28,
+            "strikeRate": 116.6,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Jatinder Singh",
+            "runs": 22,
+            "strikeRate": 122.2,
+            "fours": 3,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Zeeshan Maqsood",
+            "runs": 18,
+            "strikeRate": 112.5,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Ayaan Khan",
+            "runs": 15,
+            "strikeRate": 125.0,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Zimbabwe": {
+        "bestScore": 48,
+        "players": [
+          {
+            "playerName": "Craig Ervine",
+            "runs": 48,
+            "strikeRate": 133.3,
+            "fours": 5,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Sikandar Raza",
+            "runs": 41,
+            "strikeRate": 164.0,
+            "fours": 3,
+            "sixes": 3,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Tinashe Kamunhukamwe",
+            "runs": 32,
+            "strikeRate": 118.5,
+            "fours": 4,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Sean Williams",
+            "runs": 20,
+            "strikeRate": 133.3,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Ryan Burl",
+            "runs": 12,
+            "strikeRate": 133.3,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 9",
+    "team1": "Canada",
+    "team2": "South Africa",
+    "venue": "Guyana",
+    "result": "South Africa won",
+    "topBatters": {
+      "Canada": {
+        "bestScore": 32,
+        "players": [
+          {
+            "playerName": "Navneet Dhaliwal",
+            "runs": 32,
+            "strikeRate": 118.5,
+            "fours": 4,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Nicholas Kirton",
+            "runs": 27,
+            "strikeRate": 122.7,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Pargat Singh",
+            "runs": 21,
+            "strikeRate": 116.6,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Aaron Johnson",
+            "runs": 18,
+            "strikeRate": 120.0,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Shreyas Movva",
+            "runs": 15,
+            "strikeRate": 107.1,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "South Africa": {
+        "bestScore": 58,
+        "players": [
+          {
+            "playerName": "Quinton de Kock",
+            "runs": 58,
+            "strikeRate": 145.0,
+            "fours": 7,
+            "sixes": 2,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Reeza Hendricks",
+            "runs": 42,
+            "strikeRate": 135.4,
+            "fours": 5,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Aiden Markram",
+            "runs": 30,
+            "strikeRate": 136.3,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Heinrich Klaasen",
+            "runs": 20,
+            "strikeRate": 166.6,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "David Miller",
+            "runs": 15,
+            "strikeRate": 150.0,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 10",
+    "team1": "Namibia",
+    "team2": "Netherlands",
+    "venue": "Colombo",
+    "result": "Netherlands won",
+    "topBatters": {
+      "Namibia": {
+        "bestScore": 36,
+        "players": [
+          {
+            "playerName": "Gerhard Erasmus",
+            "runs": 36,
+            "strikeRate": 128.5,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Michael van Lingen",
+            "runs": 30,
+            "strikeRate": 125.0,
+            "fours": 4,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Jan Nicol Loftie-Eaton",
+            "runs": 22,
+            "strikeRate": 115.7,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "David Wiese",
+            "runs": 20,
+            "strikeRate": 166.6,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "JP Kotze",
+            "runs": 18,
+            "strikeRate": 120.0,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Netherlands": {
+        "bestScore": 55,
+        "players": [
+          {
+            "playerName": "Max O'Dowd",
+            "runs": 55,
+            "strikeRate": 137.5,
+            "fours": 6,
+            "sixes": 1,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Bas de Leede",
+            "runs": 32,
+            "strikeRate": 133.3,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Michael Levitt",
+            "runs": 28,
+            "strikeRate": 140.0,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Scott Edwards",
+            "runs": 20,
+            "strikeRate": 133.3,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Colin Ackermann",
+            "runs": 18,
+            "strikeRate": 128.5,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 11",
+    "team1": "New Zealand",
+    "team2": "United Arab Emirates",
+    "venue": "Chennai",
+    "result": "New Zealand won by 10 wickets",
+    "topBatters": {
+      "New Zealand": {
+        "bestScore": 89,
+        "players": [
+          {
+            "playerName": "Tim Seifert",
+            "runs": 89,
+            "strikeRate": 211.9,
+            "fours": 12,
+            "sixes": 3,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Finn Allen",
+            "runs": 84,
+            "strikeRate": 168.0,
+            "fours": 5,
+            "sixes": 5,
+            "is50": 1,
+            "is100": 0
+          }
+        ]
+      },
+      "United Arab Emirates": {
+        "bestScore": 0,
+        "players": []
+      }
+    }
+  },
+  {
+    "match": "Match 12",
+    "team1": "Pakistan",
+    "team2": "USA",
+    "venue": "Dallas",
+    "result": "Pakistan won",
+    "topBatters": {
+      "Pakistan": {
+        "bestScore": 55,
+        "players": [
+          {
+            "playerName": "Babar Azam",
+            "runs": 55,
+            "strikeRate": 144.7,
+            "fours": 6,
+            "sixes": 1,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Saim Ayub",
+            "runs": 32,
+            "strikeRate": 133.3,
+            "fours": 4,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Fakhar Zaman",
+            "runs": 28,
+            "strikeRate": 155.5,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Mohammad Rizwan",
+            "runs": 22,
+            "strikeRate": 137.5,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Iftikhar Ahmed",
+            "runs": 15,
+            "strikeRate": 150.0,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "USA": {
+        "bestScore": 42,
+        "players": [
+          {
+            "playerName": "Monank Patel",
+            "runs": 42,
+            "strikeRate": 140.0,
+            "fours": 5,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Aaron Jones",
+            "runs": 28,
+            "strikeRate": 155.5,
+            "fours": 2,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Andries Gous",
+            "runs": 25,
+            "strikeRate": 125.0,
+            "fours": 3,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Steven Taylor",
+            "runs": 19,
+            "strikeRate": 111.7,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Corey Anderson",
+            "runs": 16,
+            "strikeRate": 133.3,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 16",
+    "team1": "Sri Lanka",
+    "team2": "Oman",
+    "venue": "Pallekele",
+    "result": "Sri Lanka won by 105 runs",
+    "topBatters": {
+      "Sri Lanka": {
+        "bestScore": 61,
+        "players": [
+          {
+            "playerName": "Kusal Mendis",
+            "runs": 61,
+            "strikeRate": 135.56,
+            "fours": 7,
+            "sixes": 0,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Pavan Rathnayake",
+            "runs": 60,
+            "strikeRate": 214.29,
+            "fours": 8,
+            "sixes": 1,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Dasun Shanaka",
+            "runs": 50,
+            "strikeRate": 250.0,
+            "fours": 2,
+            "sixes": 5,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Kamindu Mendis",
+            "runs": 19,
+            "strikeRate": 271.43,
+            "fours": 1,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Pathum Nissanka",
+            "runs": 13,
+            "strikeRate": 118.18,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Oman": {
+        "bestScore": 53,
+        "players": [
+          {
+            "playerName": "Mohammad Nadeem",
+            "runs": 53,
+            "strikeRate": 94.64,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Wasim Ali",
+            "runs": 27,
+            "strikeRate": 135.0,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Jatinder Singh",
+            "runs": 12,
+            "strikeRate": 85.71,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Kashyap Prajapati",
+            "runs": 8,
+            "strikeRate": 80.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Aamir Kaleem",
+            "runs": 5,
+            "strikeRate": 83.33,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 17",
+    "team1": "Italy",
+    "team2": "Nepal",
+    "venue": "Mumbai",
+    "result": "Italy won by 10 wickets",
+    "topBatters": {
+      "Italy": {
+        "bestScore": 62,
+        "players": [
+          {
+            "playerName": "Anthony Mosca",
+            "runs": 62,
+            "strikeRate": 193.75,
+            "fours": 3,
+            "sixes": 6,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Justin Mosca",
+            "runs": 60,
+            "strikeRate": 136.36,
+            "fours": 5,
+            "sixes": 3,
+            "is50": 1,
+            "is100": 0
+          }
+        ]
+      },
+      "Nepal": {
+        "bestScore": 27,
+        "players": [
+          {
+            "playerName": "Aarif Sheikh",
+            "runs": 27,
+            "strikeRate": 112.5,
+            "fours": 3,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Rohit Paudel",
+            "runs": 23,
+            "strikeRate": 164.29,
+            "fours": 0,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Aasif Sheikh",
+            "runs": 20,
+            "strikeRate": 100.0,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Karan KC",
+            "runs": 18,
+            "strikeRate": 163.63,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Dipendra Singh Airee",
+            "runs": 17,
+            "strikeRate": 94.44,
+            "fours": 0,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 18",
+    "team1": "India",
+    "team2": "Namibia",
+    "venue": "Delhi",
+    "result": "India won by 93 runs",
+    "topBatters": {
+      "India": {
+        "bestScore": 61,
+        "players": [
+          {
+            "playerName": "Ishan Kishan",
+            "runs": 61,
+            "strikeRate": 254.17,
+            "fours": 6,
+            "sixes": 5,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Tilak Varma",
+            "runs": 25,
+            "strikeRate": 119.05,
+            "fours": 3,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Sanju Samson",
+            "runs": 22,
+            "strikeRate": 275.0,
+            "fours": 1,
+            "sixes": 3,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Shivam Dube",
+            "runs": 18,
+            "strikeRate": 180.0,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Hardik Pandya",
+            "runs": 16,
+            "strikeRate": 177.7,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Namibia": {
+        "bestScore": 29,
+        "players": [
+          {
+            "playerName": "Louren Steenkamp",
+            "runs": 29,
+            "strikeRate": 145.0,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Jan Frylinck",
+            "runs": 22,
+            "strikeRate": 146.6,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Gerhard Erasmus",
+            "runs": 18,
+            "strikeRate": 163.6,
+            "fours": 0,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Jan Nicol Loftie-Eaton",
+            "runs": 13,
+            "strikeRate": 100.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Zane Green",
+            "runs": 11,
+            "strikeRate": 57.8,
+            "fours": 0,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 19",
+    "team1": "Australia",
+    "team2": "Zimbabwe",
+    "venue": "Colombo",
+    "result": "Zimbabwe won by 23 runs",
+    "topBatters": {
+      "Australia": {
+        "bestScore": 65,
+        "players": [
+          {
+            "playerName": "Matt Renshaw",
+            "runs": 65,
+            "strikeRate": 147.73,
+            "fours": 5,
+            "sixes": 1,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Glenn Maxwell",
+            "runs": 31,
+            "strikeRate": 96.87,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Travis Head",
+            "runs": 17,
+            "strikeRate": 113.33,
+            "fours": 3,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Josh Inglis",
+            "runs": 8,
+            "strikeRate": 200.0,
+            "fours": 0,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Nathan Ellis",
+            "runs": 7,
+            "strikeRate": 175.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Zimbabwe": {
+        "bestScore": 64,
+        "players": [
+          {
+            "playerName": "Brian Bennett",
+            "runs": 64,
+            "strikeRate": 114.29,
+            "fours": 7,
+            "sixes": 0,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Tadiwanashe Marumani",
+            "runs": 35,
+            "strikeRate": 166.67,
+            "fours": 7,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Ryan Burl",
+            "runs": 35,
+            "strikeRate": 116.67,
+            "fours": 4,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Sikandar Raza",
+            "runs": 25,
+            "strikeRate": 192.31,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 20",
+    "team1": "Canada",
+    "team2": "UAE",
+    "venue": "Delhi",
+    "result": "UAE won by 5 wickets",
+    "topBatters": {
+      "Canada": {
+        "bestScore": 50,
+        "players": [
+          {
+            "playerName": "Harsh Thaker",
+            "runs": 50,
+            "strikeRate": 121.9,
+            "fours": 3,
+            "sixes": 2,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Navneet Dhaliwal",
+            "runs": 34,
+            "strikeRate": 121.4,
+            "fours": 4,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Shreyas Movva",
+            "runs": 21,
+            "strikeRate": 100.0,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Dilpreet Bajwa",
+            "runs": 11,
+            "strikeRate": 100.0,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Dillon Heyliger",
+            "runs": 8,
+            "strikeRate": 160.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "UAE": {
+        "bestScore": 74,
+        "players": [
+          {
+            "playerName": "Aryansh Sharma",
+            "runs": 74,
+            "strikeRate": 139.6,
+            "fours": 6,
+            "sixes": 3,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Sohaib Khan",
+            "runs": 51,
+            "strikeRate": 175.8,
+            "fours": 4,
+            "sixes": 4,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Alishan Sharafu",
+            "runs": 18,
+            "strikeRate": 112.5,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Muhammad Waseem",
+            "runs": 12,
+            "strikeRate": 120.0,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Asif Khan",
+            "runs": 9,
+            "strikeRate": 128.5,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 21",
+    "team1": "Netherlands",
+    "team2": "USA",
+    "venue": "Chennai",
+    "result": "USA won by 93 runs",
+    "topBatters": {
+      "Netherlands": {
+        "bestScore": 23,
+        "players": [
+          {
+            "playerName": "Bas de Leede",
+            "runs": 23,
+            "strikeRate": 135.2,
+            "fours": 3,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Scott Edwards",
+            "runs": 20,
+            "strikeRate": 142.8,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Max O'Dowd",
+            "runs": 12,
+            "strikeRate": 120.0,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Colin Ackermann",
+            "runs": 9,
+            "strikeRate": 81.8,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Michael Levitt",
+            "runs": 8,
+            "strikeRate": 114.2,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "USA": {
+        "bestScore": 79,
+        "players": [
+          {
+            "playerName": "Saiteja Mukkamalla",
+            "runs": 79,
+            "strikeRate": 154.9,
+            "fours": 5,
+            "sixes": 4,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Shubham Ranjane",
+            "runs": 48,
+            "strikeRate": 200.0,
+            "fours": 3,
+            "sixes": 3,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Monank Patel",
+            "runs": 36,
+            "strikeRate": 163.6,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Shayan Jahangir",
+            "runs": 20,
+            "strikeRate": 142.8,
+            "fours": 1,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Harmeet Singh",
+            "runs": 6,
+            "strikeRate": 150.0,
+            "fours": 0,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 24",
+    "team1": "New Zealand",
+    "team2": "South Africa",
+    "venue": "Ahmedabad",
+    "result": "South Africa won by 7 wickets",
+    "topBatters": {
+      "New Zealand": {
+        "bestScore": 40,
+        "players": [
+          {
+            "playerName": "Glenn Phillips",
+            "runs": 40,
+            "strikeRate": 142.8,
+            "fours": 3,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Finn Allen",
+            "runs": 31,
+            "strikeRate": 182.35,
+            "fours": 4,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Mark Chapman",
+            "runs": 22,
+            "strikeRate": 110.0,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Daryl Mitchell",
+            "runs": 18,
+            "strikeRate": 120.0,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "James Neesham",
+            "runs": 14,
+            "strikeRate": 140.0,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "South Africa": {
+        "bestScore": 86,
+        "players": [
+          {
+            "playerName": "Aiden Markram",
+            "runs": 86,
+            "strikeRate": 195.45,
+            "fours": 8,
+            "sixes": 4,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Quinton de Kock",
+            "runs": 34,
+            "strikeRate": 154.5,
+            "fours": 5,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "David Miller",
+            "runs": 24,
+            "strikeRate": 141.17,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Tristan Stubbs",
+            "runs": 15,
+            "strikeRate": 150.0,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Ryan Rickelton",
+            "runs": 12,
+            "strikeRate": 120.0,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 25",
+    "team1": "Nepal",
+    "team2": "West Indies",
+    "venue": "Mumbai",
+    "result": "West Indies won by 9 wickets",
+    "topBatters": {
+      "Nepal": {
+        "bestScore": 58,
+        "players": [
+          {
+            "playerName": "Dipendra Singh Airee",
+            "runs": 58,
+            "strikeRate": 123.4,
+            "fours": 3,
+            "sixes": 3,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Sompal Kami",
+            "runs": 26,
+            "strikeRate": 173.33,
+            "fours": 4,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Lokesh Bam",
+            "runs": 13,
+            "strikeRate": 86.67,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Aasif Sheikh",
+            "runs": 11,
+            "strikeRate": 110.0,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Gulshan Jha",
+            "runs": 11,
+            "strikeRate": 78.57,
+            "fours": 0,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "West Indies": {
+        "bestScore": 61,
+        "players": [
+          {
+            "playerName": "Shai Hope",
+            "runs": 61,
+            "strikeRate": 138.64,
+            "fours": 5,
+            "sixes": 3,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Shimron Hetmyer",
+            "runs": 46,
+            "strikeRate": 143.75,
+            "fours": 4,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Brandon King",
+            "runs": 22,
+            "strikeRate": 129.41,
+            "fours": 4,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 27",
+    "team1": "India",
+    "team2": "Pakistan",
+    "venue": "Colombo",
+    "result": "India won by 61 runs",
+    "topBatters": {
+      "India": {
+        "bestScore": 77,
+        "players": [
+          {
+            "playerName": "Ishan Kishan",
+            "runs": 77,
+            "strikeRate": 192.5,
+            "fours": 10,
+            "sixes": 3,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Suryakumar Yadav",
+            "runs": 32,
+            "strikeRate": 133.3,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Tilak Varma",
+            "runs": 28,
+            "strikeRate": 121.7,
+            "fours": 3,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Shivam Dube",
+            "runs": 27,
+            "strikeRate": 150.0,
+            "fours": 2,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Rinku Singh",
+            "runs": 19,
+            "strikeRate": 146.1,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Pakistan": {
+        "bestScore": 21,
+        "players": [
+          {
+            "playerName": "Iftikhar Ahmed",
+            "runs": 21,
+            "strikeRate": 123.5,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Mohammad Rizwan",
+            "runs": 18,
+            "strikeRate": 120.0,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Faheem Ashraf",
+            "runs": 16,
+            "strikeRate": 145.4,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Babar Azam",
+            "runs": 14,
+            "strikeRate": 116.6,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Shadab Khan",
+            "runs": 11,
+            "strikeRate": 110.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 28",
+    "team1": "Afghanistan",
+    "team2": "UAE",
+    "venue": "Delhi",
+    "result": "Afghanistan won by 5 wickets",
+    "topBatters": {
+      "Afghanistan": {
+        "bestScore": 53,
+        "players": [
+          {
+            "playerName": "Ibrahim Zadran",
+            "runs": 53,
+            "strikeRate": 129.27,
+            "fours": 6,
+            "sixes": 1,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Azmatullah Omarzai",
+            "runs": 40,
+            "strikeRate": 190.48,
+            "fours": 2,
+            "sixes": 3,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Darwish Rasooli",
+            "runs": 33,
+            "strikeRate": 143.48,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Sediqullah Atal",
+            "runs": 16,
+            "strikeRate": 114.29,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Gulbadin Naib",
+            "runs": 13,
+            "strikeRate": 108.33,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "UAE": {
+        "bestScore": 68,
+        "players": [
+          {
+            "playerName": "Sohaib Khan",
+            "runs": 68,
+            "strikeRate": 141.67,
+            "fours": 6,
+            "sixes": 4,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Alishan Sharafu",
+            "runs": 40,
+            "strikeRate": 129.03,
+            "fours": 4,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Syed Haider",
+            "runs": 13,
+            "strikeRate": 118.18,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Muhammad Waseem",
+            "runs": 10,
+            "strikeRate": 166.67,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Haider Ali",
+            "runs": 7,
+            "strikeRate": 77.78,
+            "fours": 0,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 29",
+    "team1": "England",
+    "team2": "Italy",
+    "venue": "Kolkata",
+    "result": "England won by 24 runs",
+    "topBatters": {
+      "England": {
+        "bestScore": 53,
+        "players": [
+          {
+            "playerName": "Will Jacks",
+            "runs": 53,
+            "strikeRate": 240.91,
+            "fours": 4,
+            "sixes": 4,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Tom Banton",
+            "runs": 30,
+            "strikeRate": 142.86,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Phil Salt",
+            "runs": 28,
+            "strikeRate": 186.67,
+            "fours": 4,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Sam Curran",
+            "runs": 25,
+            "strikeRate": 131.58,
+            "fours": 2,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Jacob Bethell",
+            "runs": 23,
+            "strikeRate": 115.0,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Italy": {
+        "bestScore": 60,
+        "players": [
+          {
+            "playerName": "Ben Manenti",
+            "runs": 60,
+            "strikeRate": 171.43,
+            "fours": 6,
+            "sixes": 3,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Grant Stewart",
+            "runs": 45,
+            "strikeRate": 160.71,
+            "fours": 4,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Justin Mosca",
+            "runs": 43,
+            "strikeRate": 126.47,
+            "fours": 7,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Emilio Gay",
+            "runs": 18,
+            "strikeRate": 150.0,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Jaspreet Singh",
+            "runs": 4,
+            "strikeRate": 80.0,
+            "fours": 0,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 32",
+    "team1": "Ireland",
+    "team2": "Zimbabwe",
+    "venue": "Kandy",
+    "result": "Match abandoned (no result)",
+    "topBatters": {
+      "Ireland": {
+        "bestScore": 0,
+        "players": []
+      },
+      "Zimbabwe": {
+        "bestScore": 0,
+        "players": []
+      }
+    }
+  },
+  {
+    "match": "Match 33",
+    "team1": "Nepal",
+    "team2": "Scotland",
+    "venue": "Mumbai",
+    "result": "Nepal won by 7 wickets",
+    "topBatters": {
+      "Nepal": {
+        "bestScore": 50,
+        "players": [
+          {
+            "playerName": "Dipendra Singh Airee",
+            "runs": 50,
+            "strikeRate": 217.39,
+            "fours": 4,
+            "sixes": 3,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Kushal Bhurtel",
+            "runs": 43,
+            "strikeRate": 122.85,
+            "fours": 1,
+            "sixes": 4,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Aasif Sheikh",
+            "runs": 33,
+            "strikeRate": 122.22,
+            "fours": 0,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Gulsan Jha",
+            "runs": 24,
+            "strikeRate": 141.17,
+            "fours": 1,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Rohit Paudel",
+            "runs": 16,
+            "strikeRate": 114.29,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Scotland": {
+        "bestScore": 71,
+        "players": [
+          {
+            "playerName": "Michael Jones",
+            "runs": 71,
+            "strikeRate": 157.78,
+            "fours": 6,
+            "sixes": 2,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "George Munsey",
+            "runs": 27,
+            "strikeRate": 93.1,
+            "fours": 4,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Brandon McMullen",
+            "runs": 24,
+            "strikeRate": 133.33,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Richie Berrington",
+            "runs": 18,
+            "strikeRate": 128.57,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Thomas Bruce",
+            "runs": 12,
+            "strikeRate": 120.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 34",
+    "team1": "South Africa",
+    "team2": "UAE",
+    "venue": "Delhi",
+    "result": "South Africa won by 6 wickets",
+    "topBatters": {
+      "South Africa": {
+        "bestScore": 36,
+        "players": [
+          {
+            "playerName": "Dewald Brevis",
+            "runs": 36,
+            "strikeRate": 144.0,
+            "fours": 1,
+            "sixes": 3,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Ryan Rickelton",
+            "runs": 30,
+            "strikeRate": 187.5,
+            "fours": 3,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Aiden Markram",
+            "runs": 28,
+            "strikeRate": 254.55,
+            "fours": 5,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Quinton de Kock",
+            "runs": 14,
+            "strikeRate": 87.5,
+            "fours": 3,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Tristan Stubbs",
+            "runs": 7,
+            "strikeRate": 70.0,
+            "fours": 0,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "UAE": {
+        "bestScore": 45,
+        "players": [
+          {
+            "playerName": "Alishan Sharafu",
+            "runs": 45,
+            "strikeRate": 118.42,
+            "fours": 5,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Muhammad Waseem",
+            "runs": 22,
+            "strikeRate": 183.33,
+            "fours": 4,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Aryansh Sharma",
+            "runs": 13,
+            "strikeRate": 76.47,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Muhammad Arfan",
+            "runs": 11,
+            "strikeRate": 61.11,
+            "fours": 0,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Sohaib Khan",
+            "runs": 6,
+            "strikeRate": 54.55,
+            "fours": 0,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 37",
+    "team1": "Italy",
+    "team2": "West Indies",
+    "venue": "Kolkata",
+    "result": "West Indies won by 42 runs",
+    "topBatters": {
+      "Italy": {
+        "bestScore": 26,
+        "players": [
+          {
+            "playerName": "Ben Manenti",
+            "runs": 26,
+            "strikeRate": 123.81,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "JJ Smuts",
+            "runs": 24,
+            "strikeRate": 88.89,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Anthony Mosca",
+            "runs": 19,
+            "strikeRate": 135.71,
+            "fours": 2,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Grant Stewart",
+            "runs": 12,
+            "strikeRate": 171.43,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Syed Naqvi",
+            "runs": 6,
+            "strikeRate": 66.67,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "West Indies": {
+        "bestScore": 75,
+        "players": [
+          {
+            "playerName": "Shai Hope",
+            "runs": 75,
+            "strikeRate": 163.04,
+            "fours": 6,
+            "sixes": 3,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Nicholas Pooran",
+            "runs": 22,
+            "strikeRate": 146.67,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Rovman Powell",
+            "runs": 18,
+            "strikeRate": 150.0,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Shimron Hetmyer",
+            "runs": 16,
+            "strikeRate": 114.29,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Jason Holder",
+            "runs": 12,
+            "strikeRate": 120.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 38",
+    "team1": "Sri Lanka",
+    "team2": "Zimbabwe",
+    "venue": "Colombo",
+    "result": "Zimbabwe won by 6 wickets",
+    "topBatters": {
+      "Sri Lanka": {
+        "bestScore": 62,
+        "players": [
+          {
+            "playerName": "Pathum Nissanka",
+            "runs": 62,
+            "strikeRate": 151.22,
+            "fours": 8,
+            "sixes": 0,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Pavan Rathnayake",
+            "runs": 44,
+            "strikeRate": 176.0,
+            "fours": 4,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Kusal Perera",
+            "runs": 22,
+            "strikeRate": 157.14,
+            "fours": 4,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Charith Asalanka",
+            "runs": 18,
+            "strikeRate": 128.57,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Kusal Mendis",
+            "runs": 14,
+            "strikeRate": 70.0,
+            "fours": 0,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Zimbabwe": {
+        "bestScore": 63,
+        "players": [
+          {
+            "playerName": "Brian Bennett",
+            "runs": 63,
+            "strikeRate": 131.25,
+            "fours": 5,
+            "sixes": 1,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Sikandar Raza",
+            "runs": 45,
+            "strikeRate": 173.08,
+            "fours": 3,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Tadiwanashe Marumani",
+            "runs": 34,
+            "strikeRate": 130.77,
+            "fours": 4,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Ryan Burl",
+            "runs": 23,
+            "strikeRate": 191.67,
+            "fours": 2,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Tony Munyonga",
+            "runs": 8,
+            "strikeRate": 266.67,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 39",
+    "team1": "Afghanistan",
+    "team2": "Canada",
+    "venue": "Chennai",
+    "result": "Afghanistan won by 82 runs",
+    "topBatters": {
+      "Afghanistan": {
+        "bestScore": 95,
+        "players": [
+          {
+            "playerName": "Ibrahim Zadran",
+            "runs": 95,
+            "strikeRate": 169.64,
+            "fours": 7,
+            "sixes": 5,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Sediqullah Atal",
+            "runs": 44,
+            "strikeRate": 137.5,
+            "fours": 2,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Rahmanullah Gurbaz",
+            "runs": 30,
+            "strikeRate": 150.0,
+            "fours": 5,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Azmatullah Omarzai",
+            "runs": 13,
+            "strikeRate": 185.71,
+            "fours": 0,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Gulbadin Naib",
+            "runs": 1,
+            "strikeRate": 50.0,
+            "fours": 0,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Canada": {
+        "bestScore": 30,
+        "players": [
+          {
+            "playerName": "Harsh Thaker",
+            "runs": 30,
+            "strikeRate": 125.0,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Saad Bin Zafar",
+            "runs": 28,
+            "strikeRate": 107.69,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Yuvraj Samra",
+            "runs": 17,
+            "strikeRate": 141.67,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Navneet Dhaliwal",
+            "runs": 8,
+            "strikeRate": 80.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Jaskaran Singh",
+            "runs": 7,
+            "strikeRate": 53.85,
+            "fours": 0,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 40",
+    "team1": "Australia",
+    "team2": "Oman",
+    "venue": "Pallekele",
+    "result": "Australia won by 9 wickets",
+    "topBatters": {
+      "Australia": {
+        "bestScore": 64,
+        "players": [
+          {
+            "playerName": "Mitchell Marsh",
+            "runs": 64,
+            "strikeRate": 193.94,
+            "fours": 7,
+            "sixes": 4,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Travis Head",
+            "runs": 32,
+            "strikeRate": 168.42,
+            "fours": 6,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Josh Inglis",
+            "runs": 12,
+            "strikeRate": 200.0,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Oman": {
+        "bestScore": 32,
+        "players": [
+          {
+            "playerName": "Wasim Ali",
+            "runs": 32,
+            "strikeRate": 96.97,
+            "fours": 4,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Jatinder Singh",
+            "runs": 17,
+            "strikeRate": 113.33,
+            "fours": 3,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Hammad Mirza",
+            "runs": 16,
+            "strikeRate": 123.08,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Karan Sonavale",
+            "runs": 12,
+            "strikeRate": 109.09,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Vinayak Shukla",
+            "runs": 9,
+            "strikeRate": 112.5,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 42",
+    "team1": "Sri Lanka",
+    "team2": "England",
+    "venue": "Pallekele",
+    "result": "England won by 51 runs",
+    "topBatters": {
+      "Sri Lanka": {
+        "bestScore": 30,
+        "players": [
+          {
+            "playerName": "Dasun Shanaka",
+            "runs": 30,
+            "strikeRate": 120.0,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Pathum Nissanka",
+            "runs": 14,
+            "strikeRate": 127.27,
+            "fours": 3,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Maheesh Theekshana",
+            "runs": 9,
+            "strikeRate": 150.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Kusal Perera",
+            "runs": 8,
+            "strikeRate": 133.33,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Wanindu Hasaranga",
+            "runs": 7,
+            "strikeRate": 116.67,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "England": {
+        "bestScore": 62,
+        "players": [
+          {
+            "playerName": "Phil Salt",
+            "runs": 62,
+            "strikeRate": 155.0,
+            "fours": 5,
+            "sixes": 1,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Will Jacks",
+            "runs": 21,
+            "strikeRate": 150.0,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Tom Banton",
+            "runs": 12,
+            "strikeRate": 109.09,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Moeen Ali",
+            "runs": 9,
+            "strikeRate": 112.5,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Sam Curran",
+            "runs": 8,
+            "strikeRate": 80.0,
+            "fours": 0,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 43",
+    "team1": "India",
+    "team2": "South Africa",
+    "venue": "Ahmedabad",
+    "result": "South Africa won by 76 runs",
+    "topBatters": {
+      "India": {
+        "bestScore": 36,
+        "players": [
+          {
+            "playerName": "Shivam Dube",
+            "runs": 36,
+            "strikeRate": 109.09,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Suryakumar Yadav",
+            "runs": 28,
+            "strikeRate": 127.27,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Tilak Varma",
+            "runs": 12,
+            "strikeRate": 85.71,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Hardik Pandya",
+            "runs": 9,
+            "strikeRate": 81.82,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Abhishek Sharma",
+            "runs": 5,
+            "strikeRate": 83.33,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "South Africa": {
+        "bestScore": 63,
+        "players": [
+          {
+            "playerName": "David Miller",
+            "runs": 63,
+            "strikeRate": 180.0,
+            "fours": 5,
+            "sixes": 3,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Dewald Brevis",
+            "runs": 45,
+            "strikeRate": 155.17,
+            "fours": 4,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Reeza Hendricks",
+            "runs": 18,
+            "strikeRate": 128.57,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Tristan Stubbs",
+            "runs": 16,
+            "strikeRate": 133.33,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Quinton de Kock",
+            "runs": 12,
+            "strikeRate": 120.0,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 44",
+    "team1": "West Indies",
+    "team2": "Zimbabwe",
+    "venue": "Mumbai",
+    "result": "West Indies won by 107 runs",
+    "topBatters": {
+      "West Indies": {
+        "bestScore": 85,
+        "players": [
+          {
+            "playerName": "Shimron Hetmyer",
+            "runs": 85,
+            "strikeRate": 250.0,
+            "fours": 7,
+            "sixes": 7,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Rovman Powell",
+            "runs": 59,
+            "strikeRate": 168.57,
+            "fours": 4,
+            "sixes": 4,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Sherfane Rutherford",
+            "runs": 31,
+            "strikeRate": 238.46,
+            "fours": 3,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Romario Shepherd",
+            "runs": 21,
+            "strikeRate": 210.0,
+            "fours": 0,
+            "sixes": 3,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Shai Hope",
+            "runs": 14,
+            "strikeRate": 116.67,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Zimbabwe": {
+        "bestScore": 43,
+        "players": [
+          {
+            "playerName": "Brad Evans",
+            "runs": 43,
+            "strikeRate": 204.76,
+            "fours": 2,
+            "sixes": 5,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Dion Myers",
+            "runs": 28,
+            "strikeRate": 186.67,
+            "fours": 3,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Sikandar Raza",
+            "runs": 27,
+            "strikeRate": 135.0,
+            "fours": 2,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Tadiwanashe Marumani",
+            "runs": 14,
+            "strikeRate": 175.0,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Tony Munyonga",
+            "runs": 14,
+            "strikeRate": 87.5,
+            "fours": 0,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 45",
+    "team1": "England",
+    "team2": "Pakistan",
+    "venue": "Pallekele",
+    "result": "England won by 2 wickets",
+    "topBatters": {
+      "England": {
+        "bestScore": 100,
+        "players": [
+          {
+            "playerName": "Harry Brook",
+            "runs": 100,
+            "strikeRate": 196.08,
+            "fours": 10,
+            "sixes": 4,
+            "is50": 1,
+            "is100": 1
+          },
+          {
+            "playerName": "Will Jacks",
+            "runs": 28,
+            "strikeRate": 121.74,
+            "fours": 1,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Sam Curran",
+            "runs": 16,
+            "strikeRate": 106.67,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Jacob Bethell",
+            "runs": 8,
+            "strikeRate": 80.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Jofra Archer",
+            "runs": 5,
+            "strikeRate": 250.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Pakistan": {
+        "bestScore": 63,
+        "players": [
+          {
+            "playerName": "Sahibzada Farhan",
+            "runs": 63,
+            "strikeRate": 140.0,
+            "fours": 7,
+            "sixes": 2,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Babar Azam",
+            "runs": 25,
+            "strikeRate": 104.17,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Fakhar Zaman",
+            "runs": 25,
+            "strikeRate": 156.25,
+            "fours": 2,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Shadab Khan",
+            "runs": 23,
+            "strikeRate": 209.09,
+            "fours": 4,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Usman Khan",
+            "runs": 8,
+            "strikeRate": 160.0,
+            "fours": 0,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 46",
+    "team1": "Sri Lanka",
+    "team2": "New Zealand",
+    "venue": "Colombo",
+    "result": "New Zealand won by 61 runs",
+    "topBatters": {
+      "Sri Lanka": {
+        "bestScore": 25,
+        "players": [
+          {
+            "playerName": "Kusal Mendis",
+            "runs": 25,
+            "strikeRate": 108.7,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Dunith Wellalage",
+            "runs": 14,
+            "strikeRate": 127.27,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Pavan Rathnayake",
+            "runs": 12,
+            "strikeRate": 85.71,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Pathum Nissanka",
+            "runs": 10,
+            "strikeRate": 111.11,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Charith Asalanka",
+            "runs": 8,
+            "strikeRate": 66.67,
+            "fours": 0,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "New Zealand": {
+        "bestScore": 32,
+        "players": [
+          {
+            "playerName": "Rachin Ravindra",
+            "runs": 32,
+            "strikeRate": 145.45,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Cole McConchie",
+            "runs": 31,
+            "strikeRate": 119.23,
+            "fours": 2,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Finn Allen",
+            "runs": 23,
+            "strikeRate": 176.92,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Mitchell Santner",
+            "runs": 22,
+            "strikeRate": 110.0,
+            "fours": 1,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Glenn Phillips",
+            "runs": 18,
+            "strikeRate": 100.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 47",
+    "team1": "South Africa",
+    "team2": "West Indies",
+    "venue": "Ahmedabad",
+    "result": "South Africa won by 9 wickets",
+    "topBatters": {
+      "South Africa": {
+        "bestScore": 82,
+        "players": [
+          {
+            "playerName": "Aiden Markram",
+            "runs": 82,
+            "strikeRate": 178.26,
+            "fours": 6,
+            "sixes": 3,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Quinton de Kock",
+            "runs": 47,
+            "strikeRate": 195.83,
+            "fours": 6,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Ryan Rickelton",
+            "runs": 45,
+            "strikeRate": 160.71,
+            "fours": 4,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "West Indies": {
+        "bestScore": 52,
+        "players": [
+          {
+            "playerName": "Romario Shepherd",
+            "runs": 52,
+            "strikeRate": 140.54,
+            "fours": 3,
+            "sixes": 4,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Jason Holder",
+            "runs": 49,
+            "strikeRate": 158.06,
+            "fours": 4,
+            "sixes": 3,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Brandon King",
+            "runs": 21,
+            "strikeRate": 190.91,
+            "fours": 5,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Shai Hope",
+            "runs": 16,
+            "strikeRate": 266.67,
+            "fours": 1,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Sherfane Rutherford",
+            "runs": 12,
+            "strikeRate": 120.0,
+            "fours": 0,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 48",
+    "team1": "India",
+    "team2": "Zimbabwe",
+    "venue": "Chennai",
+    "result": "India won by 72 runs",
+    "topBatters": {
+      "India": {
+        "bestScore": 55,
+        "players": [
+          {
+            "playerName": "Abhishek Sharma",
+            "runs": 55,
+            "strikeRate": 183.33,
+            "fours": 4,
+            "sixes": 4,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Hardik Pandya",
+            "runs": 50,
+            "strikeRate": 217.39,
+            "fours": 2,
+            "sixes": 4,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Tilak Varma",
+            "runs": 44,
+            "strikeRate": 275.0,
+            "fours": 3,
+            "sixes": 4,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Ishan Kishan",
+            "runs": 38,
+            "strikeRate": 158.33,
+            "fours": 4,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Suryakumar Yadav",
+            "runs": 33,
+            "strikeRate": 253.85,
+            "fours": 3,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Zimbabwe": {
+        "bestScore": 97,
+        "players": [
+          {
+            "playerName": "Brian Bennett",
+            "runs": 97,
+            "strikeRate": 164.41,
+            "fours": 8,
+            "sixes": 6,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Sikandar Raza",
+            "runs": 31,
+            "strikeRate": 147.62,
+            "fours": 2,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Tadiwanashe Marumani",
+            "runs": 20,
+            "strikeRate": 100.0,
+            "fours": 0,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Tony Munyonga",
+            "runs": 11,
+            "strikeRate": 183.33,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Tashinga Musekiwa",
+            "runs": 7,
+            "strikeRate": 175.0,
+            "fours": 0,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 49",
+    "team1": "England",
+    "team2": "New Zealand",
+    "venue": "Colombo",
+    "result": "England won by 4 wickets",
+    "topBatters": {
+      "England": {
+        "bestScore": 33,
+        "players": [
+          {
+            "playerName": "Tom Banton",
+            "runs": 33,
+            "strikeRate": 137.5,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Will Jacks",
+            "runs": 32,
+            "strikeRate": 177.78,
+            "fours": 2,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Harry Brook",
+            "runs": 26,
+            "strikeRate": 108.33,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Sam Curran",
+            "runs": 24,
+            "strikeRate": 109.09,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Jacob Bethell",
+            "runs": 21,
+            "strikeRate": 131.25,
+            "fours": 4,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "New Zealand": {
+        "bestScore": 39,
+        "players": [
+          {
+            "playerName": "Glenn Phillips",
+            "runs": 39,
+            "strikeRate": 139.29,
+            "fours": 3,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Tim Seifert",
+            "runs": 27,
+            "strikeRate": 135.0,
+            "fours": 3,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Finn Allen",
+            "runs": 26,
+            "strikeRate": 144.44,
+            "fours": 4,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Rachin Ravindra",
+            "runs": 19,
+            "strikeRate": 105.56,
+            "fours": 2,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Mark Chapman",
+            "runs": 15,
+            "strikeRate": 107.14,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  },
+  {
+    "match": "Match 50",
+    "team1": "Sri Lanka",
+    "team2": "Pakistan",
+    "venue": "Pallekele",
+    "result": "Pakistan won by 5 runs",
+    "topBatters": {
+      "Sri Lanka": {
+        "bestScore": 76,
+        "players": [
+          {
+            "playerName": "Dasun Shanaka",
+            "runs": 76,
+            "strikeRate": 245.16,
+            "fours": 2,
+            "sixes": 8,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Pavan Rathnayake",
+            "runs": 58,
+            "strikeRate": 156.76,
+            "fours": 4,
+            "sixes": 3,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Kamil Mishara",
+            "runs": 26,
+            "strikeRate": 173.33,
+            "fours": 4,
+            "sixes": 1,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Charith Asalanka",
+            "runs": 25,
+            "strikeRate": 138.89,
+            "fours": 1,
+            "sixes": 2,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Janith Liyanage",
+            "runs": 5,
+            "strikeRate": 166.67,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      },
+      "Pakistan": {
+        "bestScore": 100,
+        "players": [
+          {
+            "playerName": "Sahibzada Farhan",
+            "runs": 100,
+            "strikeRate": 166.67,
+            "fours": 9,
+            "sixes": 5,
+            "is50": 1,
+            "is100": 1
+          },
+          {
+            "playerName": "Fakhar Zaman",
+            "runs": 84,
+            "strikeRate": 200.0,
+            "fours": 9,
+            "sixes": 4,
+            "is50": 1,
+            "is100": 0
+          },
+          {
+            "playerName": "Usman Khan",
+            "runs": 8,
+            "strikeRate": 200.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Shadab Khan",
+            "runs": 7,
+            "strikeRate": 140.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          },
+          {
+            "playerName": "Shaheen Afridi",
+            "runs": 4,
+            "strikeRate": 200.0,
+            "fours": 1,
+            "sixes": 0,
+            "is50": 0,
+            "is100": 0
+          }
+        ]
+      }
+    }
+  }
+]
